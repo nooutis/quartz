@@ -2,7 +2,7 @@
 publish: true
 title: How should we vote?
 created: 2026-08-17T15:01:01.808Z
-modified: 2026-08-19T17:06:23.775Z
+modified: 2026-11-25T20:58:03.340Z
 tags:
   - democracy
   - economy
@@ -157,6 +157,6 @@ This method is computationally much simpler and can be implemented manually.
 
 Personally, I prefer CPO-STV in countries without a federal structure and a CPO-STV applied to multi-member districts in a constituency that is as large as possible, in order to limit the effects of gerrymandering as much as possible, in countries where it is necessary to have a balance of power between a central government and a local government. In an ideal world with unlimited computing power, I would prefer PAV because it has the property of monotonicity.
 
-[^1]: Schulze, M. (2023). Comment on “The best Condorcet‑compatible election method: Ranked Pairs”. _Constitutional Political Economy, 35_, 439 - 442. https://doi.org/10.1007/s10602-023-09415-y
+[^1]: Schulze, M. (2023). Comment on "The best Condorcet-compatible election method: Ranked Pairs". _Constitutional Political Economy_, _35_, 439–442. https://doi.org/10.1007/s10602-023-09415-y
 
-[^2]: https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election
+[^2]: Wikipedia. (n.d.). _2024 United Kingdom general election_. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/2024\_United\_Kingdom\_general\_election

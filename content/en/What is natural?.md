@@ -2,7 +2,7 @@
 publish: true
 title: What is natural?
 created: 2026-11-18T20:14:25.215Z
-modified: 2026-11-19T15:18:08.322Z
+modified: 2026-11-25T21:06:53.803Z
 tags:
   - philosophy
   - politics
@@ -34,7 +34,7 @@ This does not mean that it never makes sense to distinguish between what arises 
 ## Natural States
 
 The true political use of the concept of nature arises from the unwarranted shift from a descriptive to a normative value, rendering the concept of unnaturalness purely moral in nature: what does not occur in nature is considered unacceptable, while what does occur in nature is considered permissible.
-This logical leap is known as the “naturalistic fallacy,” that is, deducing what ought to be from what is [^1] [^2].
+This logical leap is known as the “naturalistic fallacy,” that is, deducing what ought to be from what is[^1][^2].
 This error proceeds in two stages: first, considering things that have not always been part of human behavior to be natural, as if they were independent of culture and society; and second, reducing the concept of goodness to a natural property. The result is the application of a teleological will, concealed behind the guise of common sense.
 
 ## Naturalization

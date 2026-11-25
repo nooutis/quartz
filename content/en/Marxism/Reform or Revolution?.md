@@ -2,7 +2,7 @@
 publish: true
 title: Reform or Revolution?
 created: 2026-10-20T05:52:45.589Z
-modified: 2026-10-23T06:21:20.324Z
+modified: 2026-11-25T21:06:53.802Z
 tags:
   - philosophy
   - politics
@@ -16,7 +16,7 @@ The main goal of left-wing and far-left policies is to reduce—or completely el
 
 ## A Defense of Reforms
 
-In the history of Marxist thought, the relationship between gradualism and revolutionary rupture has constituted the main line of division. Democratic institutions and social-democratic structures can serve as a ground for political maturation. Social democracy can be an instrument of transition toward socialism when it opens up a subversive path by pursuing structural reforms capable of removing growing segments of the economy from the laws of the market, strengthening workers’ control over production processes, and sharpening class consciousness rather than numbing it [^1]. From this perspective, the reformist phase does not replace the revolution but constitutes its groundwork, exacerbating the contradictions within the democratic state until it reaches a breaking point. It follows that, where democratic space exists, parties aiming to overcome capitalism cannot take refuge in abstentionism: a presence within institutional spaces is necessary to use public prerogatives as a lever of power.
+In the history of Marxist thought, the relationship between gradualism and revolutionary rupture has constituted the main line of division. Democratic institutions and social-democratic structures can serve as a ground for political maturation. Social democracy can be an instrument of transition toward socialism when it opens up a subversive path by pursuing structural reforms capable of removing growing segments of the economy from the laws of the market, strengthening workers’ control over production processes, and sharpening class consciousness rather than numbing it[^1]. From this perspective, the reformist phase does not replace the revolution but constitutes its groundwork, exacerbating the contradictions within the democratic state until it reaches a breaking point. It follows that, where democratic space exists, parties aiming to overcome capitalism cannot take refuge in abstentionism: a presence within institutional spaces is necessary to use public prerogatives as a lever of power.
 
 Participation in institutional spaces also has implications for political practice: the rejection of ideological purism and sectarian isolation. To influence the material balance of power and avoid marginalization, far-left parties must be able to engage in tactical compromise with democratic and bourgeois forces. Such a compromise addresses two needs: on the one hand, to seize political power in order to secure social advances for the subordinate classes, since the masses—when crushed by poverty and deprived of the material time and educational tools—are incapable of developing political consciousness; on the other hand, to exploit the internal contradictions within the ranks of the ruling class. Parliamentary compromise must not result in integration into the existing order, but must be subordinated to a strategy of counter-power and institutional tension aimed at exposing, through the practical test of events, the contradictions and limits of capitalism.
 
@@ -40,4 +40,4 @@ There is, therefore, no real contradiction in the use of these two strategies: o
 
 [^1]: Luxemburg, R. (1908). _Reform or Revolution_ \[Social Reform or Revolution]. (First published 1899, revised 2nd ed. 1908).
 
-[^2]: Marx, K. & Engels, F. (1848). Manifesto of the Communist Party. Bildungs-Gesellschaft für Arbeiter.
+[^2]: Marx, K., & Engels, F. (1848). _Manifesto of the Communist Party_. Bildungs-Gesellschaft für Arbeiter.

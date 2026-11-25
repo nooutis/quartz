@@ -2,7 +2,7 @@
 publish: true
 title: Cos'è naturale?
 created: 2026-11-12T14:05:52.639Z
-modified: 2026-11-19T15:18:26.637Z
+modified: 2026-11-25T21:06:53.803Z
 tags:
   - philosophy
   - politics
@@ -34,7 +34,7 @@ Questo non significa che non abbia mai senso distinguere tra ciò che nasce dall
 ## Gli stati naturali
 
 Il vero uso politico del concetto di natura nasce nel passaggio indebito dal valore descrittivo a quello normativo rendendo il concetto di innaturalità di carattere puramente morale: ciò che non accade in natura è considerato come inaccettabile, mentre ciò che vi appartiene è considerato lecito.
-Questo salto logico prende il nome di “fallacia naturalistica”, ossia dedurre ciò che deve essere da ciò che è [^1][^2].
+Questo salto logico prende il nome di “fallacia naturalistica”, ossia dedurre ciò che deve essere da ciò che è[^1][^2].
 Questo errore procede in due fasi, ossia quella di considerare naturali cose che non appartengono al comportamento umano da sempre come se non fossero dipendenti dalla cultura e dalla società e quella di ridurre il concetto di bontà a una proprietà naturale. Il risultato è l'applicazione di una volontà teleologica nascondendola dietro al buonsenso.
 
 ## La naturalizzazione

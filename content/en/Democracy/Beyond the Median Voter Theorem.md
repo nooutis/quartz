@@ -2,14 +2,14 @@
 publish: true
 title: Beyond the Median Voter Theorem
 created: 2026-11-12T08:04:06.640Z
-modified: 2026-11-12T14:13:20.838Z
+modified: 2026-11-25T21:06:53.801Z
 tags:
   - philosophy
   - politics
   - economy
 ---
 
-[[it/Democrazia/Al di là del teorema dell'elettore mediano|Italiano]]
+[[Al di là del teorema dell'elettore mediano|Italiano]]
 
 ## Introduction
 
@@ -31,7 +31,7 @@ Although the left has been the primary victim of the shift toward the center, ra
 
 ## Against Ideological Purism
 
-The main risk facing those involved in left-wing politics is failing to come to terms with the fact that reality is unjust and that it is not possible to solve all the problems afflicting it within a single human lifetime. This gives rise to two tendencies: the first is to give up in the face of the world’s cruelty, and the second is to take refuge in ideological purism that allows for no compromise whatsoever. It is not necessary to lose one’s radicalism, which is, in fact, an essential element for gaining political power, as demonstrated by the crisis of European social democratic parties: [[The Perfect Electoral System|politics does not converge toward the center]] [^1][^2], and is often driven by radical forces, both on the right and the left, whose role is to impose their political agenda. Compromise, when done correctly, does not mean losing one’s radicalism: [[Reform or Revolution?#In Defense of Reforms|institutional power is extremely important if it serves as a counterpower.]]
+The main risk facing those involved in left-wing politics is failing to come to terms with the fact that reality is unjust and that it is not possible to solve all the problems afflicting it within a single human lifetime. This gives rise to two tendencies: the first is to give up in the face of the world’s cruelty, and the second is to take refuge in ideological purism that allows for no compromise whatsoever. It is not necessary to lose one’s radicalism, which is, in fact, an essential element for gaining political power, as demonstrated by the crisis of European social democratic parties: [[The Perfect Electoral System|politics does not converge toward the center]][^1][^2], and is often driven by radical forces, both on the right and the left, whose role is to impose their political agenda. Compromise, when done correctly, does not mean losing one’s radicalism: [[Reform or Revolution?#In Defense of Reforms|institutional power is extremely important if it serves as a counterpower.]]
 
 ## The Anatomy of a Compromise
 
@@ -48,6 +48,6 @@ Having clarified the necessity of political compromise, it is necessary to disti
 
 Compromise ceases to be a defeat for those with a radical agenda only when it is conceived as a temporary expression of the balance of power; otherwise, it is an essential (and even useful) process for building a more emancipated and sustainable social system.
 
-[^1]: Stokes, D. E. (1963). Spatial models of party competition. _The American Political Science Review_, \_57(2), 368–377. doi:10.2307/1952828
+[^1]: Stokes, D. E. (1963). Spatial models of party competition. _The American Political Science Review_, _57_(2), 368–377. https://doi.org/10.2307/1952828
 
-[^2]: Adams, J. F., III, S. M., & Grofman, B. (2009). _A unified theory of party competition_. doi:10.1017/cbo9780511614453
+[^2]: Adams, J. F., Merrill, S., III, & Grofman, B. (2009). _A unified theory of party competition_. Cambridge University Press. https://doi.org/10.1017/CBO9780511614453

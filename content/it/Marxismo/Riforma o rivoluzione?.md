@@ -2,7 +2,7 @@
 publish: true
 title: Riforma o rivoluzione?
 created: 2026-10-16T05:15:00.000Z
-modified: 2026-10-23T06:18:32.659Z
+modified: 2026-11-25T21:06:53.806Z
 tags:
   - philosophy
   - politics
@@ -16,7 +16,7 @@ L'obiettivo principale delle politiche di sinistra e di estrema sinistra è quel
 
 ## Apologia delle riforme
 
-Nella storia del pensiero marxista, il rapporto tra gradualismo e rottura rivoluzionaria ha costituito la principale linea di frattura. Le istituzioni democratiche e gli assetti socialdemocratici possono fungere da terreno di maturazione politica. La socialdemocrazia può essere uno strumento di transizione verso il socialismo nel momento in cui apre uno sbocco sovversivo perseguendo riforme strutturali, capaci di sottrarre frazioni crescenti di economia alle leggi del mercato, rafforzare il controllo dei lavoratori sui processi produttivi e acuire la coscienza di classe anziché anestetizzarla [^1]. In tale prospettiva, la fase riformista non si sostituisce alla rivoluzione, ma ne costituisce il terreno di preparazione, esacerbando nello Stato democratico le contraddizioni fino a portarlo al punto di rottura. Ne deriva che, laddove esista agibilità democratica, i partiti che mirano al superamento del capitalismo non possono rifugiarsi nell'astensionismo: la presenza negli spazi istituzionali è necessaria per utilizzare le prerogative pubbliche come leva di potere.
+Nella storia del pensiero marxista, il rapporto tra gradualismo e rottura rivoluzionaria ha costituito la principale linea di frattura. Le istituzioni democratiche e gli assetti socialdemocratici possono fungere da terreno di maturazione politica. La socialdemocrazia può essere uno strumento di transizione verso il socialismo nel momento in cui apre uno sbocco sovversivo perseguendo riforme strutturali, capaci di sottrarre frazioni crescenti di economia alle leggi del mercato, rafforzare il controllo dei lavoratori sui processi produttivi e acuire la coscienza di classe anziché anestetizzarla[^1]. In tale prospettiva, la fase riformista non si sostituisce alla rivoluzione, ma ne costituisce il terreno di preparazione, esacerbando nello Stato democratico le contraddizioni fino a portarlo al punto di rottura. Ne deriva che, laddove esista agibilità democratica, i partiti che mirano al superamento del capitalismo non possono rifugiarsi nell'astensionismo: la presenza negli spazi istituzionali è necessaria per utilizzare le prerogative pubbliche come leva di potere.
 La partecipazione agli spazi istituzionali impone conseguenze anche sul piano della prassi politica: il rifiuto del purismo ideologico e dell'isolamento settario. Per incidere sui rapporti di forza materiali ed evitare la marginalizzazione, i partiti di estrema sinistra devono saper praticare il compromesso tattico con le forze democratiche e borghesi. Tale compromesso risponde a due necessità: da un lato conquistare potere politico per ottenere avanzamenti sociali per le classi subalterne, in quanto le masse, se schiacciate dalla povertà e private del tempo materiale e degli strumenti formativi, sono incapaci di maturare coscienza politica; dall'altro, sfruttare le contraddizioni interne al fronte della classe dominante. Il compromesso parlamentare non deve risolversi in un'integrazione nell'ordine esistente, ma deve essere subordinato a una strategia di contropotere e di tensione istituzionale che abbia come obiettivo rendere manifesti, alla prova pratica dei fatti, le contraddizioni e i limiti del capitalismo.
 
 ## Cosa rende possibile una rivoluzione?
@@ -36,4 +36,4 @@ Non esiste, dunque, una vera contraddizione nell'uso delle due strategie: il sup
 
 [^1]: Luxemburg, R. (1908). _Reform or revolution_ \[Social reform or revolution]. (First published 1899, revised 2nd ed. 1908).
 
-[^2]: Marx, K. & Engels, F. (1848). Manifest der Kommunistischen Partei. Bildungs-Gesellschaft für Arbeiter.
+[^2]: Marx, K., & Engels, F. (1848). _Manifest der Kommunistischen Partei_. Bildungs-Gesellschaft für Arbeiter.

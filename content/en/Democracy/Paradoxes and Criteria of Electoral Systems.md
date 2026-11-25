@@ -2,7 +2,7 @@
 publish: true
 title: Paradoxes and Criteria of Electoral Systems
 created: 2026-08-19T16:59:47.231Z
-modified: 2026-10-30T11:12:16.391Z
+modified: 2026-11-25T21:04:20.577Z
 tags:
   - democracy
   - economy
@@ -158,7 +158,7 @@ Therefore, B wins the election, even though they lose in both districts when con
 
 > Increasing the number of preferences for a candidate should not cause that same candidate to lose the election.
 
-As with monotonicity, this criterion is not met by IRV[^2].
+As with monotonicity, this criterion is not met by IRV (see [[How should we vote?]]).
 
 ## Sincere Voting
 
@@ -166,6 +166,4 @@ As with monotonicity, this criterion is not met by IRV[^2].
 
 All the voting systems we have examined so far, except for anti-plurality, fail to meet this criterion. However, in real-world elections, manipulating preferences is so complex that it is impossible to determine in advance what is advantageous when using a voting system designed to resist manipulation (See [[Democratic dilemma]]).
 
-[^1]: https://en.wikipedia.org/wiki/Plurality_voting
-
-[^2]: [[How should we vote?]]
+[^1]: Wikipedia. (n.d.). _Plurality voting_. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/Plurality\_voting

@@ -2,7 +2,7 @@
 publish: true
 title: Paradossi e criteri dei sistemi elettorali
 created: 2026-08-11T17:32:47.693Z
-modified: 2026-08-19T17:11:45.982Z
+modified: 2026-11-25T21:04:17.100Z
 tags:
   - democracy
   - politics
@@ -149,7 +149,7 @@ Quindi $B$ vince le elezioni, nonostante perda nei due collegi se separati.
 
 > Il fatto di aumentare il numero di preferenze per un candidato non deve fare in modo che lo stesso perda le elezioni.
 
-Come nel caso della monotonicità, questo criterio non è rispettato dall'IRV[^2]
+Come nel caso della monotonicità, questo criterio non è rispettato dall'IRV (vedi [[Come si dovrebbe votare?]]).
 
 ## Voto sincero
 
@@ -157,6 +157,4 @@ Come nel caso della monotonicità, questo criterio non è rispettato dall'IRV[^2
 
 Tutti i sistemi di voto che abbiamo visto finora, ad eccezione dell'antipluralità, non sono in grado di soddisfare questo criterio. Tuttavia, nelle elezioni reali, la manipolazione delle preferenze è così complessa che non è possibile stabilire a priori cosa convenga votare se si utilizza un sistema di voto resistente alla manipolazione (Vedi  [[Il dilemma democratico]]).
 
-[^1]: https://en.wikipedia.org/wiki/Plurality_voting
-
-[^2]: [[Come si dovrebbe votare?]]
+[^1]: Wikipedia. (n.d.). _Plurality voting_. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/Plurality\_voting

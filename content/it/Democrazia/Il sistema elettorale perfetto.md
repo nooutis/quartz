@@ -2,7 +2,7 @@
 publish: true
 title: Il sistema elettorale perfetto
 created: 2026-08-12T12:50:58.852Z
-modified: 2026-10-30T11:12:46.629Z
+modified: 2026-11-25T21:06:53.804Z
 tags:
   - democracy
   - economy
@@ -51,13 +51,13 @@ Una caratteristica speciale dell'elettore mediano, è che, oltre a dare come ris
 
 Questo sistema ha una caratteristica fondamentale: poiché l'elettore a essere premiato è l'elettore mediano, il centro viene favorito rispetto agli estremi, dunque la convenienza del politico è quella di spostarsi verso il centro, ottenendo sia i voti dei moderati che quelli dei radicali. Nella realtà, però, avvengono due fenomeni che rendono la strategia di spostarsi verso il centro fallimentare, soprattutto se fatto a sinistra: l'inefficacia del modello di preferenza unimodale e l'allontanamento degli elettori dal paradigma della scelta razionale.
 
-1. Spesso gli elettori non hanno una preferenza unimodale, ma bimodale, ossia preferiscono gli estremi rispetto al centro, indipendentemente dall'ideologia degli estremisti. In particolare sembra che ci sia una fascia di elettori che preferisce un'azione concreta del governo rispetto alla percezione di un'inazione [^1].
-2. Soprattutto a sinistra, gli elettori preferiscono non votare che votare per un partito che, sebbene sia il più vicino alle loro idee, si trova troppo poco a sinistra. [^2] Questo potrebbe derivare dal fatto che a sinistra il voto tende ad avere valore ideologico e non solo di utilità pratica.
+1. Spesso gli elettori non hanno una preferenza unimodale, ma bimodale, ossia preferiscono gli estremi rispetto al centro, indipendentemente dall'ideologia degli estremisti. In particolare sembra che ci sia una fascia di elettori che preferisce un'azione concreta del governo rispetto alla percezione di un'inazione[^1].
+2. Soprattutto a sinistra, gli elettori preferiscono non votare che votare per un partito che, sebbene sia il più vicino alle loro idee, si trova troppo poco a sinistra.[^2] Questo potrebbe derivare dal fatto che a sinistra il voto tende ad avere valore ideologico e non solo di utilità pratica.
 
 ### Conclusioni
 
 L'illusione di una scelta razionale e delle preferenze unimodali, che renderebbero possibile un sistema perfetto, sono sfortunatamente incapaci di spiegare in modo soddisfacente il comportamento degli esseri umani, caratterizzati da comportamenti irrazionali. Questo implica che la strategia dell'elettore mediano, a prima vista così convincente e logica, non è adatta a vincere le elezioni, soprattutto a sinistra. La soluzione, come vedremo in seguito, è la radicalizzazione, che può essere portata avanti in diversi modi.
 
-[^1]: https://www.researchgate.net/publication/271817998_Do_Something_Politics_and_Double-Peaked_Policy_Preferences
+[^1]: Egan, P. J. (2014). "Do something" politics and double-peaked policy preferences. _The Journal of Politics_, _76_(2), 333–349. https://www.researchgate.net/publication/271817998\_Do\_Something\_Politics\_and\_Double-Peaked\_Policy\_Preferences
 
-[^2]: https://www.cambridge.org/core/books/beyond-social-democracy/losing-the-middle-ground/5BC955192A4328004AE46990F5B54826
+[^2]: Abou-Chadi, T., Häusermann, S., Mitteregger, R., Mosimann, N., & Wagner, M. (2024). Losing the middle ground. In S. Häusermann & H. Kitschelt (Eds.), _Beyond social democracy: The transformation of the left in emerging knowledge societies_. Cambridge University Press. https://www.cambridge.org/core/books/beyond-social-democracy/losing-the-middle-ground/5BC955192A4328004AE46990F5B54826

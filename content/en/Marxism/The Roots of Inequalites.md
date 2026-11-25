@@ -2,7 +2,7 @@
 publish: true
 title: The Roots of Inequalities
 created: 2026-10-15T11:38:33.648Z
-modified: 2026-11-04T18:09:02.588Z
+modified: 2026-11-25T21:06:53.803Z
 tags:
   - philosophy
   - politics
@@ -18,7 +18,7 @@ Marx’s indisputable influence on political thought, particularly on the left, 
 
 ## Where do inequalities stem from?
 
-For most of history, human beings have lived in a context where institutionalized inequalities did not exist [^9].  The question of how this model broke down is therefore crucial to understanding the nature of contemporary societies. Although there is no linear, hierarchical progression, at a certain point in history there was a transition from a society in which the centralization of political power did not exist – due to the horizontal distribution of that power – to societies with a clearly defined leader. The transition from segmentary formations to centralized systems was a discontinuous process, characterized by experimentation, hybrid systems and the gradual consolidation of centralized power due to various factors, listed below: [^1][^2]
+For most of history, human beings have lived in a context where institutionalized inequalities did not exist[^9].  The question of how this model broke down is therefore crucial to understanding the nature of contemporary societies. Although there is no linear, hierarchical progression, at a certain point in history there was a transition from a society in which the centralization of political power did not exist – due to the horizontal distribution of that power – to societies with a clearly defined leader. The transition from segmentary formations to centralized systems was a discontinuous process, characterized by experimentation, hybrid systems and the gradual consolidation of centralized power due to various factors, listed below:[^1][^2]
 
 | Theoretical Reference          | Main Mechanism                                                                   | Evolutionary dynamics                                                                                     |
 | ------------------------------ | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -43,7 +43,7 @@ As seen previously, the former are contingent and independent of capitalism itse
 #### Capitalism and Patriarchy
 
 The link between these two systems is highly complex: capitalism has supplanted the patriarchal social structure that preceded it (and which had existed for millennia across vast swathes of the planet) while absorbing those aspects of it that served its purposes. In particular, the gender-based division of labour has made it possible to render domestic and care work – which is essential for the maintenance of society – free of charge, without adding to the direct costs of production. It must be noted, however, that this division has not always been present under capitalism: during the period of industrialization, women, men and children were all proletarianized without distinction: the breadwinner model was merely a compromise between trade union struggles and the need to stabilise reproduction in a period that was not yet technologically advanced (mortality rates had soared), while now, with the automation of domestic tasks, capital is returning to its original mode of operation: treating every human being indiscriminately as a mere unit of wage labour.\
-This demonstrates that gender subordination is a contingent historical configuration and that the elimination of patriarchal remnants is fully compatible with capitalist production: this would entail a shift towards a purely economic dividing line. [^10]
+This demonstrates that gender subordination is a contingent historical configuration and that the elimination of patriarchal remnants is fully compatible with capitalist production: this would entail a shift towards a purely economic dividing line.[^10]
 
 ### Capitalism and Racism
 
@@ -51,13 +51,13 @@ Whereas the relationship between capitalism and patriarchy is linked to continge
 
 #### The future of Capitalism
 
-In countries that have transitioned from a planned economy to a market economy, there has been a sharp rise in inequality during the transition, due to the centralisation of economic power by the elites and the loss of purchasing power among the average citizen [^5][^6]: the only way to reduce economic inequality is to act directly on the economic system. Economic inequality is on the rise [^7] and this affects everyone: an individual’s reduced economic power translates into a reduced ability to influence society and difficulties in accessing quality goods and services, a risk that is amplified for marginalized social groups, as they are more vulnerable to poverty. Historical data indicate that capital tends to become concentrated, and the only way to reduce this phenomenon is to intervene directly to prevent the formation of monopolies and break up those that already exist. The solution – following the introduction of policies for the redistribution and democratisation of credit, while also implementing public control in sectors where this is necessary, so as to prevent new monopolies from forming in the future – lies in a complete rethinking of the way we conceive of production: capitalism naturally tends towards the formation of monopolies [^8]. Social-democratic reforms act as a buffer, allowing exploitation and economic hierarchies to be reduced before they are eliminated entirely
+In countries that have transitioned from a planned economy to a market economy, there has been a sharp rise in inequality during the transition, due to the centralisation of economic power by the elites and the loss of purchasing power among the average citizen[^5][^6]: the only way to reduce economic inequality is to act directly on the economic system. Economic inequality is on the rise[^7] and this affects everyone: an individual’s reduced economic power translates into a reduced ability to influence society and difficulties in accessing quality goods and services, a risk that is amplified for marginalized social groups, as they are more vulnerable to poverty. Historical data indicate that capital tends to become concentrated, and the only way to reduce this phenomenon is to intervene directly to prevent the formation of monopolies and break up those that already exist. The solution – following the introduction of policies for the redistribution and democratisation of credit, while also implementing public control in sectors where this is necessary, so as to prevent new monopolies from forming in the future – lies in a complete rethinking of the way we conceive of production: capitalism naturally tends towards the formation of monopolies[^8]. Social-democratic reforms act as a buffer, allowing exploitation and economic hierarchies to be reduced before they are eliminated entirely
 
 ## Conclusions
 
 Social hierarchies can be significantly reduced through social democratic policies, without overhauling the capitalist economic system, while achieving substantive equality requires a complete rethinking of the economy as a whole. It is interesting to note that Marx’s first definition of communism is that of a society in which there is no division of labour: this echoes the original idea of human egalitarianism, characterized not only by substantive equality, but also by the absence of a rigid, hierarchical division of labour. The fundamental problem, which will be addressed in a subsequent article, is that of managing to create a society that is organized but not hierarchical.
 
-[^1]: Crespo, E. A., & Appel, T. N. (2020). How competition drove social complexity: The role of war in the emergence of states, both ancient and modern. _Brazilian Journal of Political Economy_, \_40(4), 728–745. https://doi.org/10.1590/0101-31572020-3055
+[^1]: Crespo, E. A., & Appel, T. N. (2020). How competition drove social complexity: The role of war in the emergence of states, both ancient and modern. _Brazilian Journal of Political Economy_, _40_(4), 728–745. https://doi.org/10.1590/0101-31572020-3055
 
 [^2]: Abrutyn, S., & Lawrence, K. (2018). Polity\*. _Open Collections_. https://doi.org/10.14288/1.0371630
 
@@ -67,9 +67,9 @@ Social hierarchies can be significantly reduced through social democratic polici
 
 [^5]: Mitra, P., & Yemtsov, R. (2006). Increasing inequality in transition economies: Is there more to come? In _World Bank, Washington, DC eBooks_. https://doi.org/10.1596/1813-9450-4007
 
-[^6]: Pascall, G., & Manning, N. (2000). Gender and social policy: comparing welfare states in Central and Eastern Europe and the former Soviet Union. _Journal of European Social Policy_, \_10(3), 240–266. https://doi.org/10.1177/a013497
+[^6]: Pascall, G., & Manning, N. (2000). Gender and social policy: Comparing welfare states in Central and Eastern Europe and the former Soviet Union. _Journal of European Social Policy_, _10_(3), 240–266. https://doi.org/10.1177/a013497
 
-[^7]: World Inequality Report 2026. (7 April 2026). _Global Economic Inequality – World Inequality Report 2026_. https://wir2026.wid.world/insight/global-economic-inequity/
+[^7]: World Inequality Report 2026. (2026, April 7). _Global economic inequality – World Inequality Report 2026_. https://wir2026.wid.world/insight/global-economic-inequity/
 
 [^8]: Sawyer, M. (November 2022). _Monopoly capitalism in the past four decades – White Rose Research Online_. Whiterose.ac.uk. https://eprints.whiterose.ac.uk/id/eprint/194354/
 

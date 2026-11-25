@@ -2,7 +2,7 @@
 publish: true
 title: The Perfect Electoral System
 created: 2026-10-07T19:12:26.186Z
-modified: 2026-10-07T19:16:49.499Z
+modified: 2026-11-25T21:06:53.802Z
 tags:
   - democracy
   - economy
@@ -51,13 +51,13 @@ A special feature of the median voter is that, in addition to yielding a Condorc
 
 This system has a fundamental characteristic: since the median voter is the one who is rewarded, the center is favored over the extremes; therefore, it is in the politician’s interest to move toward the center, thereby securing the votes of both moderates and radicals. In reality, however, two phenomena occur that render the strategy of moving toward the center ineffective, especially when done from the left: the ineffectiveness of the unimodal preference model and voters’ deviation from the paradigm of rational choice.
 
-1. Voters often do not have a unimodal preference but rather a bimodal one; that is, they prefer the extremes over the center, regardless of the extremists’ ideology. In particular, there appears to be a segment of voters who prefer concrete government action over the perception of inaction [^1]
-2. Especially on the left, voters would rather not vote than vote for a party that, although closest to their ideas, is not far enough to the left. [^2] This may stem from the fact that, on the left, voting tends to have ideological value rather than merely practical utility.
+1. Voters often do not have a unimodal preference but rather a bimodal one; that is, they prefer the extremes over the center, regardless of the extremists’ ideology. In particular, there appears to be a segment of voters who prefer concrete government action over the perception of inaction[^1]
+2. Especially on the left, voters would rather not vote than vote for a party that, although closest to their ideas, is not far enough to the left.[^2] This may stem from the fact that, on the left, voting tends to have ideological value rather than merely practical utility.
 
 ### Conclusions
 
 The illusion of rational choice and unimodal preferences—which would make a perfect system possible—unfortunately fails to satisfactorily explain human behavior, which is characterized by irrationality. This implies that the median voter strategy, which at first glance seems so convincing and logical, is not suitable for winning elections, especially on the left. The solution, as we will see, is radicalization, which can be pursued in various ways.
 
-[^1]: https://www.researchgate.net/publication/271817998_Do_Something_Politics_and_Double-Peaked_Policy_Preferences
+[^1]: Egan, P. J. (2014). "Do something" politics and double-peaked policy preferences. _The Journal of Politics_, _76_(2), 333–349. https://www.researchgate.net/publication/271817998\_Do\_Something\_Politics\_and\_Double-Peaked\_Policy\_Preferences
 
-[^2]: https://www.cambridge.org/core/books/beyond-social-democracy/losing-the-middle-ground/5BC955192A4328004AE46990F5B54826
+[^2]: Abou-Chadi, T., Häusermann, S., Mitteregger, R., Mosimann, N., & Wagner, M. (2024). Losing the middle ground. In S. Häusermann & H. Kitschelt (Eds.), _Beyond social democracy: The transformation of the left in emerging knowledge societies_. Cambridge University Press. https://www.cambridge.org/core/books/beyond-social-democracy/losing-the-middle-ground/5BC955192A4328004AE46990F5B54826

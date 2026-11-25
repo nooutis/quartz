@@ -2,7 +2,7 @@
 publish: true
 title: La società industriale e la post-scarsità
 created: 2026-06-20T16:55:05.000Z
-modified: 2026-10-28T18:33:52.212Z
+modified: 2026-11-25T21:06:53.805Z
 tags:
   - philosophy
   - politics
@@ -26,7 +26,7 @@ Lo sviluppo tecnologico è una condizione necessaria[^1][^2] ma non sufficiente[
 
 ### 2. Democrazia
 
-La ricchezza generata dall’automazione non arriva necessariamente ai lavoratori. Un'altra tendenza del capitalismo è quella di concentrare il capitale e la ricchezza che ne deriva[^5], questo perché, senza una redistribuzione della ricchezza, si crea un circolo vizioso in cui il denaro diventa strumento per ottenerne ancora di più [^6] .  Le politiche di redistribuzione sono quindi, in un primo momento, indispensabili per garantire che la crescita tecnologica sia a beneficio di tutti in equal misura e non solo di una minoranza esigua della popolazione. [[Riforma o rivoluzione?|La soluzione definitiva a questo problema non può essere socialdemocratica]], nonostante questo modello sia una tappa fondamentale nella riduzione delle disuguaglianze: se si mantiene il capitalismo, la tendenza alla concentrazione delle risorse non viene eliminata, ma solamente ridotta o parzialmente castrata: anche nelle più avanzate socialdemocrazie occidentali esiste una pesante disparità patrimoniale tra la maggioranza della popolazione e l'1% più ricco che causa instabilità e può indebolire fortemente la tenuta democratica del paese [^7]. La gestione dei mezzi di produzione, almeno nel contesto dei beni essenziali, definiti attraverso l'analisi delle esigenze contingenti da individuare sia a livello locale che globale attraverso processi deliberativi e partecipativi a più livelli da parte della popolazione, deve essere democratica e non può più essere affidata ai mercati. Il mercato incentiva come unica metrica quella del profitto, che non è necessariamente in linea con l'interesse collettivo. Qualora non si fosse in grado di implementare queste soluzioni, è possibile che i beni, pur avendo un costo marginale pressoché nullo, non siano accessibili a tutti perché resi artificialmente scarsi da un monopolio (o da un cartello) privati.
+La ricchezza generata dall’automazione non arriva necessariamente ai lavoratori. Un'altra tendenza del capitalismo è quella di concentrare il capitale e la ricchezza che ne deriva[^5], questo perché, senza una redistribuzione della ricchezza, si crea un circolo vizioso in cui il denaro diventa strumento per ottenerne ancora di più[^6] .  Le politiche di redistribuzione sono quindi, in un primo momento, indispensabili per garantire che la crescita tecnologica sia a beneficio di tutti in equal misura e non solo di una minoranza esigua della popolazione. [[Riforma o rivoluzione?|La soluzione definitiva a questo problema non può essere socialdemocratica]], nonostante questo modello sia una tappa fondamentale nella riduzione delle disuguaglianze: se si mantiene il capitalismo, la tendenza alla concentrazione delle risorse non viene eliminata, ma solamente ridotta o parzialmente castrata: anche nelle più avanzate socialdemocrazie occidentali esiste una pesante disparità patrimoniale tra la maggioranza della popolazione e l'1% più ricco che causa instabilità e può indebolire fortemente la tenuta democratica del paese[^7]. La gestione dei mezzi di produzione, almeno nel contesto dei beni essenziali, definiti attraverso l'analisi delle esigenze contingenti da individuare sia a livello locale che globale attraverso processi deliberativi e partecipativi a più livelli da parte della popolazione, deve essere democratica e non può più essere affidata ai mercati. Il mercato incentiva come unica metrica quella del profitto, che non è necessariamente in linea con l'interesse collettivo. Qualora non si fosse in grado di implementare queste soluzioni, è possibile che i beni, pur avendo un costo marginale pressoché nullo, non siano accessibili a tutti perché resi artificialmente scarsi da un monopolio (o da un cartello) privati.
 
 ## Il tecnofeudalismo
 
@@ -42,7 +42,7 @@ La post-scarsità rappresenta un traguardo da perseguire; tuttavia esso deve ess
 
 [^3]: Marx, K. (1859). _Zur Kritik der politischen Oekonomie_. Verlag von Franz Duncker.
 
-[^4]: Bain, P. G., & Bongiorno, C. R. (2022). \_"Evidence from 33 countries challenges the assumption of unlimited wants."Nature Sustainability, 5(8), 669–673.
+[^4]: Bain, P. G., & Bongiorno, C. R. (2022). Evidence from 33 countries challenges the assumption of unlimited wants. _Nature Sustainability_, _5_(8), 669–673. https://doi.org/10.1038/s41893-022-00902-y
 
 [^5]: Marx, K. (1867). _Das Kapital: Kritik der politischen Oekonomie_ (Bd. 1). Verlag von Otto Meissner.
 
