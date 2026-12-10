@@ -33,7 +33,7 @@ function patchFile(filePath, replacements) {
   }
 }
 
-// 1. Graph: halo stroke on labels, faster zoom visibility curve, and IT/EN language isolation
+// 1. Graph: halo stroke on labels, faster zoom visibility curve, IT/EN language isolation, and uniform purple blobs
 const graphFiles = [
   path.join(process.cwd(), "node_modules/@quartz-community/graph/dist/index.js"),
   path.join(process.cwd(), "node_modules/@quartz-community/graph/dist/components/index.js"),
@@ -43,26 +43,38 @@ for (const file of graphFiles) {
     // 1.1 Text creation: dark halo stroke for readability over links
     {
       name: "graph-text-halo",
-      search: `style:{fontSize:Hu*15,fill:ot.color,fontFamily:et},resolution:window.devicePixelRatio*4`,
-      replace: `style:{fontSize:Hu*15,fill:ot.color,fontFamily:et,stroke:{color:"#030611",width:4,join:"round"}},resolution:window.devicePixelRatio*4`,
+      search: `style:{fontSize:Vu*15,fill:lt.color,fontFamily:nt},resolution:window.devicePixelRatio*4`,
+      replace: `style:{fontSize:Vu*15,fill:lt.color,fontFamily:nt,stroke:{color:"#030611",width:4,join:"round"}},resolution:window.devicePixelRatio*4`,
     },
     // 1.2 Zoom handler: labels fade in smoothly once zoomed in (k * opacityScale > 1)
     {
       name: "graph-zoom-curve",
-      search: `su=Math.max((B.k*zu-1)/3.75,0)`,
-      replace: `su=Math.max(0,Math.min(1,(B.k*zu-1)/.6))`,
+      search: `Du=Math.max((b.k*qu-1)/3.75,0)`,
+      replace: `Du=Math.max(0,Math.min(1,(b.k*qu-1)/.6))`,
     },
     // 1.3 Language filter: isolate nodes by language (and exclude folder/tag nodes)
     {
       name: "graph-lang-nodes",
-      search: `try{tu=ju(await fetchData)}catch(D){return console.error("[Graph] Error loading data:",D),function(){}}`,
-      replace: `try{var _raw=ju(await fetchData);tu=new Map;var _cur=C||(typeof document!=="undefined"&&document.body?.dataset?.slug)||"";var _isIt=_cur.startsWith("it/")||_cur==="it";var _isEn=_cur.startsWith("en/")||_cur==="en";_raw.forEach(function(_v,_k){if(_k==="/"||_k.endsWith("/")||_k==="it"||_k==="en")return;if(_k.startsWith("tags/"))return;if(_isIt&&(_k.startsWith("en/")||_k==="en"))return;if(_isEn&&(_k.startsWith("it/")||_k==="it"))return;tu.set(_k,_v)})}catch(D){return console.error("[Graph] Error loading data:",D),function(){}}`,
+      search: `try{nu=Gu(await fetchData)}catch(D){return console.error("[Graph] Error loading data:",D),function(){}}`,
+      replace: `try{var _raw=Gu(await fetchData);nu=new Map;var _cur=g||(typeof document!=="undefined"&&document.body?.dataset?.slug)||"";var _isIt=_cur.startsWith("it/")||_cur==="it";var _isEn=_cur.startsWith("en/")||_cur==="en";_raw.forEach(function(_v,_k){if(_k==="/"||_k.endsWith("/")||_k==="it"||_k==="en")return;if(_k.startsWith("tags/"))return;if(_isIt&&(_k.startsWith("en/")||_k==="en"))return;if(_isEn&&(_k.startsWith("it/")||_k==="it"))return;nu.set(_k,_v)})}catch(D){return console.error("[Graph] Error loading data:",D),function(){}}`,
     },
     // 1.4 Link filter: prevent direct cross-language edges between Italian and English notes
     {
       name: "graph-lang-links",
-      search: `for(let a of s.links||[]){let c=$(a);e.has(c)&&o(f,c)}`,
-      replace: `let _isItL=f.startsWith("it/")||f==="it",_isEnL=f.startsWith("en/")||f==="en";for(let a of s.links||[]){let c=$(a);let _isItC=c.startsWith("it/")||c==="it",_isEnC=c.startsWith("en/")||c==="en";if((_isItL&&_isEnC)||(_isEnL&&_isItC))continue;e.has(c)&&o(f,c)}`,
+      search: `for(let i of s.links||[]){let c=V(i);e.has(c)&&o(F,c)}`,
+      replace: `let _isItL=F.startsWith("it/")||F==="it",_isEnL=F.startsWith("en/")||F==="en";for(let i of s.links||[]){let c=V(i);let _isItC=c.startsWith("it/")||c==="it",_isEnC=c.startsWith("en/")||c==="en";if((_isItL&&_isEnC)||(_isEnL&&_isItC))continue;e.has(c)&&o(F,c)}`,
+    },
+    // 1.5 Uniform node color: all non-current note nodes (visited and unvisited) share the same color; keep tag color
+    {
+      name: "graph-uniform-node-color",
+      search: `function ct(D){var _=D.id===g;return _?it:D.id.startsWith("tags/")?at:G.has(D.id)?st:ot}`,
+      replace: `function ct(D){return D.id===g?it:D.id.startsWith("tags/")?at:ot}`,
+    },
+    // 1.6 Keep tag nodes as hollow rings; highlight current node; solid fill for all other note blobs
+    {
+      name: "graph-uniform-node-draw",
+      search: `N.circle(0,0,Oe(ae)),pt?(N.fill({color:tt}),N.stroke({width:2,color:me.color,alpha:me.alpha})):N.fill({color:me.color,alpha:me.alpha})`,
+      replace: `ae.id===g?(N.circle(0,0,Oe(ae)+1.5),N.fill({color:me.color,alpha:me.alpha}),N.stroke({width:2.5,color:ru,alpha:.9})):pt?(N.circle(0,0,Oe(ae)),N.fill({color:tt}),N.stroke({width:2,color:me.color,alpha:me.alpha})):(N.circle(0,0,Oe(ae)),N.fill({color:me.color,alpha:me.alpha}))`,
     },
   ])
 }
@@ -76,8 +88,8 @@ for (const file of explorerFiles) {
   patchFile(file, [
     {
       name: "explorer-lang-filter",
-      search: `function su(u,e,t,n,r,i="",o){let l=o?.folder,d=o?.file;if(!l||!d)return;let s=i?i+"/"+u.slugSegment:u.slugSegment,D=y(t);`,
-      replace: `function su(u,e,t,n,r,i="",o){let l=o?.folder,d=o?.file;if(!l||!d)return;let s=i?i+"/"+u.slugSegment:u.slugSegment,D=y(t);let _cur=D||(typeof document!=="undefined"&&document.body?.dataset?.slug)||"";let _isIt=_cur==="it"||_cur.startsWith("it/");let _isEn=_cur==="en"||_cur.startsWith("en/");let _ns=u.slug||u.data?.slug||u.slugSegment||"";if(_isIt&&(_ns==="en"||_ns.startsWith("en/")||u.slugSegment==="en"))return;if(_isEn&&(_ns==="it"||_ns.startsWith("it/")||u.slugSegment==="it"))return;`,
+      search: `function ae(e,u,t,n,r,o="",i,l=new Set){let D=i?.folder,s=i?.file;if(!D||!s)return;let f=o?o+"/"+e.slugSegment:e.slugSegment;`,
+      replace: `function ae(e,u,t,n,r,o="",i,l=new Set){let D=i?.folder,s=i?.file;if(!D||!s)return;let f=o?o+"/"+e.slugSegment:e.slugSegment;let _cur=t||(typeof document!=="undefined"&&document.body?.dataset?.slug)||"";let _isIt=_cur==="it"||_cur.startsWith("it/");let _isEn=_cur==="en"||_cur.startsWith("en/");let _ns=e.slug||e.data?.slug||e.slugSegment||"";if(_isIt&&(_ns==="en"||_ns.startsWith("en/")||e.slugSegment==="en"))return;if(_isEn&&(_ns==="it"||_ns.startsWith("it/")||e.slugSegment==="it"))return;`,
     },
   ])
 }

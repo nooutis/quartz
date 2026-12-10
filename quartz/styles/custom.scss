@@ -121,6 +121,14 @@ body[data-slug^="en"] {
   transition: height 0.3s ease;
 }
 
+.graph-view.color-fill {
+  color: var(--secondary);
+}
+
+.graph-view.color-fill-focused {
+  color: #ffffff;
+}
+
 // Homepage Graph View (Much bigger height & prominent layout)
 body[data-slug="index"],
 body[data-slug="it/index"],
