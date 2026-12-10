@@ -2,7 +2,7 @@
 publish: true
 title: Paradossi e criteri dei sistemi elettorali
 created: 2026-08-11T17:32:47.693Z
-modified: 2026-11-25T21:04:17.100Z
+modified: 2026-12-07T17:57:20.900Z
 tags:
   - democracy
   - politics
@@ -12,13 +12,14 @@ tags:
 
 [[Paradoxes and Criteria of Electoral Systems|English]]
 
+
 # I risultati di un sistema imperfetto
 
-Come dimostrato nell'articolo [[Il dilemma democratico]], non esistono sistemi elettorali che possano essere manipolati; non abbiamo tuttavia visto nel dettaglio quali siano le manifestazioni pratiche di questo fenomeno. Passeremo ora in rassegna alcuni criteri che possono essere utilizzati per valutare l'efficacia di un sistema elettorale, con degli esempi di applicazione.
+Come dimostrato nell'articolo [[Il dilemma democratico]], non esistono sistemi elettorali che possano essere manipolati; non abbiamo tuttavia visto nel dettaglio quali siano le manifestazioni pratiche di questo fenomeno. Passeremo ora in rassegna alcuni criteri che possono essere utilizzati per valutare l'efficacia di un sistema elettorale, con degli esempi di applicazione. 
 
 ## Criterio della maggioranza
 
-> Se un candidato è il preferito della maggioranza assoluta degli elettori, allora deve essere eletto.
+>Se un candidato è il preferito della maggioranza assoluta degli elettori, allora deve essere eletto.
 
 Un esempio di sistema elettorale che fallisce questo criterio è il sistema di voto in cui si vota per i candidati che non si vogliono eleggere, ossia il voto di [antipluralità](https://en.wikipedia.org/wiki/Anti-plurality_voting)
 Facciamo un esempio:
@@ -31,17 +32,17 @@ $A$ è preferito dal 60% degli elettori, ma $B$ ha 0 veti, quindi sarà lui a es
 
 ## Criterio della sconfitta della maggioranza
 
-> Se la maggioranza assoluta degli elettori non ha dato la sua preferenza a un candidato, allora questo non deve essere eletto.
+>Se la maggioranza assoluta degli elettori non ha dato la sua preferenza a un candidato, allora questo non deve essere eletto.
 
-Questo è il primo esempio di criterio che il maggioritario non soddisfa[^1]. È molto semplice immaginare una votazione con tre candidati in cui nessuno dei tre prende la maggioranza assoluta dei voti. In questo caso il candidato eletto non ha il supporto della maggioranza assoluta degli elettori.
+Questo è il primo esempio di criterio che il maggioritario non soddisfa. È molto semplice immaginare una votazione con tre candidati in cui nessuno dei tre prende la maggioranza assoluta dei voti. In questo caso il candidato eletto non ha il supporto della maggioranza assoluta degli elettori.
 
 ## Criterio della maggioranza mutuale
 
-> Se la maggioranza assoluta degli elettori preferisce un gruppo di candidati a tutti gli altri, allora il vincitore deve essere parte di questo gruppo
+>Se la maggioranza assoluta degli elettori preferisce un gruppo di candidati a tutti gli altri, allora il vincitore deve essere parte di questo gruppo
 
 Anche in questo caso il maggioritario non soddisfa il criterio. Prendiamo come esempio una situazione con tre candidati e cento elettori.
 
-| **Numero di elettori** | **Ordine di preferenza** | \*\*Voto assegnato \*\* |
+| **Numero di elettori** | **Ordine di preferenza** | **Voto assegnato ** |
 | ---------------------- | ------------------------ | ------------------- |
 | **25**                 | $A > B > C$              | $A$                 |
 | **35**                 | $B > A > C$              | $B$                 |
@@ -61,7 +62,6 @@ Da [[Il dilemma democratico#I paradossi nei processi di decisione|Il dilemma dem
 | **32 elettori**    | $D > A > B > C$          |
 | **0 elettori**     | $A$ come 1ª scelta       |
 $A$ viene eliminato subito, nonostante sia un vincitore di Condorcet (ossia vince uno scontro diretto con tutti gli altri candidati).
-
 ## Criterio dello sconfitto di Condorcet
 
 > Il vincitore delle elezioni non deve essere un perdente di Condorcet, ossia un candidato che perderebbe in uno scontro diretto con tutti gli altri candidati.
@@ -74,7 +74,7 @@ L'esempio di [[Paradossi e criteri dei sistemi elettorali#Criterio della maggior
 
 Prendiamo come esempio una situazione di tre candidati e cento elettori con il sistema di voto di anti-pluralità
 
-| **Numero di elettori** | **Ordine di preferenza** | \*\*Veto assegnato \*\* |
+| **Numero di elettori** | **Ordine di preferenza** | **Veto assegnato ** |
 | ---------------------- | ------------------------ | ------------------- |
 | **100**                | $A > B > C$              | $C$                 |
 
@@ -99,13 +99,13 @@ L'insieme di Smith è $\{ A,B,C\}$ , ma $D$ è il vincitore delle elezioni.
 
 > L'aumento delle preferenze a un candidato non deve peggiorare la sua posizione finale nelle elezioni.
 
-L'IRV è famosamente non monotonico. L'esempio è contenuto nell'articolo [[Come si dovrebbe votare?#Sistemi di voto a preferenza multipla| Come si dovrebbe votare?]]
+L'IRV è famosamente non monotonico. L'esempio è contenuto nell'articolo [[Come si dovrebbe votare?#Sistemi di voto a preferenza multipla|Come si dovrebbe votare?]]
 
 ## Consistenza
 
 > Se si uniscono due insiemi di preferenze in cui $A$ è preferito a $B$, allora il risultato delle elezioni con l'insieme unione come insieme di preferenze deve preferire $A$ a $B$.
 
-L'IRV ha il difetto di non essere consistente. Ecco l'esempio:
+L'IRV ha il difetto di non essere consistente. Ecco un esempio:
 
 ### Primo collegio:
 
@@ -125,23 +125,20 @@ Vincitore: $A$
 | **3**        | $C > A > B$              |
 Vincitore: $A$
 
-### Unione dei due collegi:
-
+### Unione dei due collegi:  
 #### Prime preferenze
 
 - **$A$:** $5 + 5 = 10$ voti
 - **$B$:** $3 + 6 = 9$ voti
 - **$C$:** $5 + 3 = 8$ voti
-
 #### Svolgimento IRV:
-
 1. Round 1: $C$ si trova all'ultimo posto con 8 voti e viene eliminato.
 2. Trasferimento dei voti di $C$:
-   - I 5 elettori del Collegio 1 ($C > B > A$) passano a **$B$**.
-   - I 3 elettori del Collegio 2 ($C > A > B$) passano ad **$A$**.
+    - I 5 elettori del Collegio 1 ($C > B > A$) passano a **$B$**.
+    - I 3 elettori del Collegio 2 ($C > A > B$) passano ad **$A$**.
 3. Round 2:
-   - **$B$:** $9 + 5 = 14$ voti
-   - **$A$:** $10 + 3 = 13$ voti
+    - **$B$:** $9 + 5 = 14$ voti  
+    - **$A$:** $10 + 3 = 13$ voti 
 
 Quindi $B$ vince le elezioni, nonostante perda nei due collegi se separati.
 
@@ -155,6 +152,4 @@ Come nel caso della monotonicità, questo criterio non è rispettato dall'IRV (v
 
 > Un elettore non ha incentivi a votare per qualcunno che non sia il suo candidato preferito
 
-Tutti i sistemi di voto che abbiamo visto finora, ad eccezione dell'antipluralità, non sono in grado di soddisfare questo criterio. Tuttavia, nelle elezioni reali, la manipolazione delle preferenze è così complessa che non è possibile stabilire a priori cosa convenga votare se si utilizza un sistema di voto resistente alla manipolazione (Vedi  [[Il dilemma democratico]]).
-
-[^1]: Wikipedia. (n.d.). _Plurality voting_. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/Plurality\_voting
+Tutti i sistemi di voto che abbiamo visto finora, ad eccezione dell'antipluralità, non sono in grado di soddisfare questo criterio. Tuttavia, nelle elezioni reali, la manipolazione delle preferenze è così complessa che non è possibile stabilire a priori cosa convenga votare se si utilizza un sistema di voto resistente alla manipolazione (Vedi [[Il dilemma democratico]]).

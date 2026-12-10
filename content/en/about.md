@@ -5,6 +5,7 @@ created: 2026-08-03T13:40:48.566Z
 modified: 2026-08-11T15:37:11.203Z
 ---
 
+
 I'm Charlotte, a young woman with a passion for literature, philosophy, politics, and mathematics. On this website, I aim to explore these subjects, striving to maintain a rational and analytical approach.
 
 ## What You'll Find Here
@@ -14,5 +15,5 @@ This space is a platform for creative expression. I write to share my thoughts a
 ## Connect & Subscribe
 
 - **Substack**: [CharlotteWrites](https://substack.com/@ch4rlott3writes)
-- **Instagram**: [@ch4rlott3\_reads](https://www.instagram.com/ch4rlott3_reads?igsh=MWcwYmdyam03aWR6eA%3D%3D\&utm_source=qr)
+- **Instagram**: [@ch4rlott3_reads](https://www.instagram.com/ch4rlott3_reads?igsh=MWcwYmdyam03aWR6eA%3D%3D&utm_source=qr)
 - **YouTube**: [CharlotteSpeaks](https://www.youtube.com/@oytismand)
