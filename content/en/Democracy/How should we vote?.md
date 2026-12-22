@@ -2,7 +2,7 @@
 publish: true
 title: How should we vote?
 created: 2026-08-17T15:01:01.808Z
-modified: 2026-12-22T15:54:56.947Z
+modified: 2026-12-22T16:23:44.146Z
 tags:
   - democracy
   - economy
@@ -38,7 +38,7 @@ When attempting to expand the number of available options, the situation becomes
 1. The option receiving the most votes does not necessarily obtain an absolute majority.  
 2. The voter expresses a single preference, effectively eliminating any ranking of preferences within the list of options.  
   
-Both of these problems lead to real-world effects, particularly the so-called [Duverger's Law](https://en.wikipedia.org/wiki/Duverger%27s_law): in a plurality system, there is a tendency to form a two-party system, as a third party is likely to simply siphon votes away from the party ideologically closest to it. A voter acting rationally is therefore compelled to avoid voting for emerging parties, fearing that their vote will be wasted. Voters who do not adhere to the principle of rational choice may even choose not to vote at all. The system also suffers from other well-known paradoxical effects, explored in more detail in the article [[Paradoxes and Criteria of Electoral Systems]].  
+Both of these problems lead to real-world effects, particularly the so-called Duverger's Law[^1]: in a plurality system, there is a tendency to form a two-party system, as a third party is likely to simply siphon votes away from the party ideologically closest to it. A voter acting rationally is therefore compelled to avoid voting for emerging parties, fearing that their vote will be wasted. Voters who do not adhere to the principle of rational choice may even choose not to vote at all. The system also suffers from other well-known paradoxical effects, explored in more detail in the article [[Paradoxes and Criteria of Electoral Systems]].  
   
 ### Multiple-Preference Voting Systems  
   
@@ -74,7 +74,7 @@ Now, consider a new scenario in which two voters who initially supported A chang
   
 This time, A is eliminated, having 26 votes. A's votes are redistributed to B, who therefore wins the election with 53 votes.  
   
-A better system in this case is [Ranked pairs](https://en.wikipedia.org/wiki/Ranked_pairs)[^1]. The method involves evaluating the preference between all possible pairs of candidates, then using these comparisons to determine a winner, starting with the pairs with the largest difference in preference. Consider the previous scenario:  
+A better system in this case is Ranked pairs[^2][^3]. The method involves evaluating the preference between all possible pairs of candidates, then using these comparisons to determine a winner, starting with the pairs with the largest difference in preference. Consider the previous scenario:  
   
 * A vs. B:  
 	* Prefer A: 28 + 45 = 73  
@@ -105,7 +105,7 @@ In some cases, such as elections for parliamentary members, it may be possible f
   
 ### Gerrymandering  
   
-Dividing a territory into electoral districts creates a problem: the same territory, divided into districts with different shapes, can produce varied electoral results. Consider an example with a population of 25 people to be divided into 5 districts. Suppose that 60% of voters support party A and 40% support party B. If divided uniformly into five districts, we would obtain three districts for party A and two for party B. However, we could also divide them in another way: we could create two districts containing only voters for party A and divide the remaining voters uniformly among the remaining three districts. In this way, party B would receive three districts, despite receiving less than half of the votes. In a non-two-party system, such as the United Kingdom, this phenomenon can be even more pronounced: in the most recent election, the Labour Party received 33% of the votes and 63% of the seats (while Reform UK, led by Nigel Farage, received less than 1% of the seats with 14% of the vote)[^2]. In the latter case, gerrymandering is not intentional, but it often is, as seen in some districts within the [United States Electoral College](https://thefulcrum.us/electoral-reforms/worst-gerrymandered-districts). Ironically, the best way to fight gerrymandering, without changing the electoral system, would be to manipulate the districts in such a way as to achieve a result that is proportional to the vote.  
+Dividing a territory into electoral districts creates a problem: the same territory, divided into districts with different shapes, can produce varied electoral results. Consider an example with a population of 25 people to be divided into 5 districts. Suppose that 60% of voters support party A and 40% support party B. If divided uniformly into five districts, we would obtain three districts for party A and two for party B. However, we could also divide them in another way: we could create two districts containing only voters for party A and divide the remaining voters uniformly among the remaining three districts. In this way, party B would receive three districts, despite receiving less than half of the votes. In a non-two-party system, such as the United Kingdom, this phenomenon can be even more pronounced: in the most recent election, the Labour Party received 33.7% of the votes and 63.2% of the seats (while Reform UK, led by Nigel Farage, received less than 1% of the seats with 14.3% of the vote)[^4]. In the latter case, gerrymandering is not intentional, but it often is, as seen in some United States congressional districts[^5]. Ironically, the best way to fight gerrymandering, without changing the electoral system, would be to manipulate the districts in such a way as to achieve a result that is proportional to the vote.  
   
 ### Proportional Representation  
   
@@ -115,7 +115,7 @@ The simplest way to distribute seats in proportion to voters' choices is through
 2. The threshold for representation.  
 3. The greater difficulty in forming a stable government.  
   
-The first problem is largely due to the second: many voters avoid voting for parties they genuinely support, fearing that the party will not surpass the threshold for representation, effectively crippling smaller parties. The third problem is due to the fact that it is difficult for any party to obtain an absolute majority of votes: it is almost always necessary to form a coalition government, and the most voted party can be excluded from forming a coalition government, as happened, for example, [after the 2023 Spanish parliamentary elections](https://es.wikipedia.org/wiki/Elecciones_generales_de_España_de_2023). This is not necessarily a problem: a coalition government can still represent the majority of voters, but the phenomenon of a "grand coalition" – a coalition government composed of ideologically diverse parties – can be seen as a form of betrayal, rendering voters' votes meaningless: citizens feel that their vote has no real impact on the government, and that politicians are not accountable for their actions.  
+The first problem is largely due to the second: many voters avoid voting for parties they genuinely support, fearing that the party will not surpass the threshold for representation, effectively crippling smaller parties. The third problem is due to the fact that it is difficult for any party to obtain an absolute majority of votes: it is almost always necessary to form a coalition government, and the most voted party can be excluded from forming a coalition government, as happened, for example, after the 2023 Spanish parliamentary elections[^6]. This is not necessarily a problem: a coalition government can still represent the majority of voters, but the phenomenon of a "grand coalition" – a coalition government composed of ideologically diverse parties – can be seen as a form of betrayal, rendering voters' votes meaningless: citizens feel that their vote has no real impact on the government, and that politicians are not accountable for their actions.  
   
 ### Majority Bonuses  
   
@@ -128,9 +128,9 @@ There is no academic consensus on which is the best multi-winner electoral syste
 1. Single Transferable Vote (STV)  
 2. Proportional Approval Voting (PAV)  
   
-In the first case, voters can express multiple preferences, ranking candidates in order of preference. If a party fails to surpass the necessary threshold to win a seat, or receives more votes than are necessary to win a seat, these votes are redistributed. This system is similar to [[#Multiple-Preference Voting Systems|IRV]], and there are corrective systems such as [CPO-STV](https://en.wikipedia.org/wiki/CPO-STV), which compares the results of all possible elections to find the one that best reflects voters' desires. While not all problems are solved – for example, even CPO-STV does not possess the property of monotonicity – it is less susceptible to manipulation than traditional STV. The biggest problem is computational: finding the result of an election using CPO-STV without a computer is practically impossible.  
+In the first case, voters can express multiple preferences, ranking candidates in order of preference. If a party fails to surpass the necessary threshold to win a seat, or receives more votes than are necessary to win a seat, these votes are redistributed. This system is similar to [[#Multiple-Preference Voting Systems|IRV]], and there are corrective systems such as CPO-STV[^7], which compares the results of all possible elections to find the one that best reflects voters' desires. While not all problems are solved – for example, unlike traditional STV (which is definitively non-monotonic), monotonicity for CPO-STV has neither been proven nor disproven by a counterexample – it is less susceptible to manipulation than traditional STV. The biggest problem is computational: finding the result of an election using CPO-STV without a computer is practically impossible.  
   
-[PAV](https://en.wikipedia.org/wiki/Proportional_approval_voting) works differently: voters choose all candidates they support (without ranking them). Then, it evaluates all possible election outcomes and assigns a score to each. The number of votes for each candidate is multiplied by H(r) = 1 + 1/2 + ... + 1/r, where r is the number of elected candidates. The scenario with the highest score wins. Consider an example with three candidates and two elected:  
+PAV[^8] works differently: voters choose all candidates they support (without ranking them). Then, it evaluates all possible election outcomes and assigns a score to each. The number of votes for each candidate is multiplied by H(r) = 1 + 1/2 + ... + 1/r, where r is the number of elected candidates. The scenario with the highest score wins. Consider an example with three candidates and two elected:  
   
 Consider three candidates A, B, and C, and three groups of voters:  
   
@@ -146,7 +146,7 @@ Construct a table with the possible election outcomes:
 | A, C | 45 x 1 = 45 | 35 x 1 = 35 | 20 x 1 = 20 | 100 |  
 | B, C | 45 x 1 = 45 | 35 x 1 = 35 | 20 x 0 = 0 | 80 |  
   
-The result is A, C. This voting system, unlike STV, satisfies the monotonicity criterion. The biggest problem with this method is its high computational requirements: for each seat added, it is necessary to calculate twice as many possible outcomes. To approximate this problem, we can use the Sequential Proportional Approval Voting (SPAV) method, which follows this logical principle:  
+The result is A, C. This voting system, unlike STV, satisfies the monotonicity criterion. The biggest problem with this method is its high computational requirements: choosing $k$ seats from $m$ candidates requires evaluating $\binom{m}{k}$ possible committees, a number that grows rapidly with $m$ and $k$ (making exact computation intractable at large scale). To approximate this problem, we can use the Sequential Proportional Approval Voting (SPAV) method[^8], which follows this logical principle:  
 
 1. Each vote is worth 1 / (Number of candidates already elected + 1).  
 2. Elect the candidate with the most votes.  
@@ -156,6 +156,18 @@ This method is computationally much simpler and can be implemented manually.
   
 Personally, I prefer CPO-STV in countries without a federal structure and a CPO-STV applied to multi-member districts in a constituency that is as large as possible, in order to limit the effects of gerrymandering as much as possible, in countries where it is necessary to have a balance of power between a central government and a local government. In an ideal world with unlimited computing power, I would prefer PAV because it has the property of monotonicity.  
   
-[^1]: Schulze, M. (2023). Comment on "The best Condorcet-compatible election method: Ranked Pairs". *Constitutional Political Economy*, *35*, 439–442. https://doi.org/10.1007/s10602-023-09415-y  
-  
-[^2]: Wikipedia. (n.d.). *2024 United Kingdom general election*. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election
+[^1]: Duverger, M. (1954). *Political parties: Their organization and activity in the modern state* (B. North & R. North, Trans.). Methuen. (Original work published 1951)
+
+[^2]: Tideman, T. N. (1987). Independence of clones as a criterion for voting rules. *Social Choice and Welfare*, *4*(3), 185–206. https://doi.org/10.1007/BF00433944
+
+[^3]: Schulze, M. (2023). Comment on "The best Condorcet-compatible election method: Ranked Pairs". *Constitutional Political Economy*, *35*, 439–442. https://doi.org/10.1007/s10602-023-09415-y
+
+[^4]: Cracknell, R., & Baker, C. (2024). *General Election 2024: Results and analysis* (Research Briefing CBP-10009). House of Commons Library. https://researchbriefings.files.parliament.uk/documents/CBP-10009/CBP-10009.pdf
+
+[^5]: Stephanopoulos, N. O., & McGhee, E. M. (2015). Partisan gerrymandering and the efficiency gap. *University of Chicago Law Review*, *82*(2), 831–900.
+
+[^6]: Junta Electoral Central. (2023, August 30). Resolución por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado celebradas el 23 de julio de 2023 (BOE-A-2023-18907). *Boletín Oficial del Estado*. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-18907
+
+[^7]: Tideman, N. (1995). The single transferable vote. *Journal of Economic Perspectives*, *9*(1), 27–38. https://doi.org/10.1257/jep.9.1.27
+
+[^8]: Lackner, M., & Skowron, P. (2023). *Multi-winner voting with approval preferences*. Springer. https://doi.org/10.1007/978-3-031-09016-5

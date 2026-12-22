@@ -2,7 +2,7 @@
 publish: true
 title: Paradossi sulla natura di Dio
 created: 2026-12-10T11:37:21.280Z
-modified: 2026-12-22T15:55:13.969Z
+modified: 2026-12-22T16:08:03.564Z
 tags:
   - philosophy
   - religion
@@ -49,10 +49,10 @@ Se Dio esiste, allora è molto più importante salvare la sua onnipotenza radica
 
 Nel momento in cui permettere l'onnipotenza assoluta è il criterio fondamentale di valutazione, come vuole fare questo testo, la soluzione di Cartesio è la più coerente, anche se non è completamente soddisfacente. I due problemi affrontati da Cartesio sono in realtà irrisolti: pur riuscendo a spiegare l'onnipotenza di Dio, Cartesio non riesce a caratterizzarlo senza ragionamenti circolari. Sfortunatamente è impossibile massimizzare contemporaneamente onnipotenza assoluta, onniscienza assoluta, razionalità autonoma e libero arbitrio umano. 
 
-[^1]: Descartes, R. (1897). À Mersenne, 15 avril 1630. In C. Adam & P. Tannery (Cur.), _Œuvres de Descartes_ (Vol. 1, pp. 135–147). Léopold Cerf. (Opera originale pubblicata nel 1630)
+[^1]: Descartes, R. (1897). À Mersenne, 15 avril 1630. In C. Adam & P. Tannery (A cura di), _Œuvres de Descartes_ (Vol. 1, pp. 135–147). Léopold Cerf. (Opera originale pubblicata nel 1630)
 
 [^2]: Cantor, G. (1891). Über eine elementare Frage der Mannigfaltigkeitslehre. _Jahresbericht der Deutschen Mathematiker-Vereinigung_, _1_, 75–78.
 	
 
-[^3]: Descartes, R. (1904). _Meditationes de prima philosophia_ (Meditatio III e IV, pp. 52–53). In C. Adam & P. Tannery (Cur.), _Œuvres de Descartes_ (Vol. 7). Léopold Cerf. (Opera originale pubblicata nel 1641)
+[^3]: Descartes, R. (1904). _Meditationes de prima philosophia_ (Meditatio III e IV, pp. 52–53). In C. Adam & P. Tannery (A cura di), _Œuvres de Descartes_ (Vol. 7). Léopold Cerf. (Opera originale pubblicata nel 1641)
 	

@@ -2,7 +2,7 @@
 publish: true
 title: What is natural?
 created: 2026-11-18T20:14:25.215Z
-modified: 2026-12-08T19:03:58.070Z
+modified: 2026-12-22T16:23:44.158Z
 tags:
   - philosophy
   - politics
@@ -34,7 +34,7 @@ This logical leap is known as the “naturalistic fallacy,” that is, deducing 
 This error proceeds in two stages: first, considering things that have not always been part of human behavior to be natural, as if they were independent of culture and society; and second, reducing the concept of goodness to a natural property. The result is the application of a teleological will, concealed behind the guise of common sense.
 
 ## Naturalization
-Throughout history, the ruling classes have systematically naturalized social institutions to make them unassailable. If a social structure is considered a law of nature, it cannot be criticized or reformed, and any attempt to subvert it becomes irrational and self-destructive: biology determines certain characteristics of human beings, but it does not determine the social and economic structures built upon physiological differences between individuals. This behavior also stems from the human tendency to attribute an eternal and immutable value to one’s own life context. Many phenomena that are today regarded as laws of nature have origins much closer in time and are often purely local in nature, frequently linked to the Victorian era—such as the nuclear family, certain gender roles, many cultural traditions, the way the workday is organized, and even the dishes we eat.
+Throughout history, the ruling classes have systematically naturalized social institutions to make them unassailable. If a social structure is considered a law of nature, it cannot be criticized or reformed, and any attempt to subvert it becomes irrational and self-destructive: biology determines certain characteristics of human beings, but it does not determine the social and economic structures built upon physiological differences between individuals. This behavior also stems from the human tendency to attribute an eternal and immutable value to one’s own life context. Many phenomena that are today regarded as laws of nature have origins much closer in time and are often purely local in nature, frequently linked to the Victorian era—such as the bourgeois ideal of the nuclear family, certain gender roles, many cultural traditions, the way the workday is organized, and even the dishes we eat.
 ### Nature and Culture
 One of the reasons why it is so important to travel and learn about other cultures is precisely this: to deconstruct one’s own view of nature, acknowledging the contingency of one’s own customs. Almost nothing that human beings experience is determined by biological or physical factors, but is rather the result of a complex interaction between physical, environmental, and cultural characteristics.
 

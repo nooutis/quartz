@@ -2,7 +2,7 @@
 publish: true
 title: Paradossi e criteri dei sistemi elettorali
 created: 2026-08-11T17:32:47.693Z
-modified: 2026-12-22T15:55:13.966Z
+modified: 2026-12-22T16:22:45.584Z
 tags:
   - democracy
   - politics
@@ -13,7 +13,7 @@ tags:
 [[Paradoxes and Criteria of Electoral Systems|English]]
 
 
-# I risultati di un sistema imperfetto
+## I risultati di un sistema imperfetto
 
 Come dimostrato nell'articolo [[Il dilemma democratico]], non esistono sistemi elettorali che non possano essere manipolati; non abbiamo tuttavia visto nel dettaglio quali siano le manifestazioni pratiche di questo fenomeno. Passeremo ora in rassegna alcuni criteri che possono essere utilizzati per valutare l'efficacia di un sistema elettorale, con degli esempi di applicazione. 
 
@@ -21,7 +21,7 @@ Come dimostrato nell'articolo [[Il dilemma democratico]], non esistono sistemi e
 
 >Se un candidato è il preferito della maggioranza assoluta degli elettori, allora deve essere eletto.
 
-Un esempio di sistema elettorale che fallisce questo criterio è il sistema di voto in cui si vota per i candidati che non si vogliono eleggere, ossia il voto di [antipluralità](https://en.wikipedia.org/wiki/Anti-plurality_voting)
+Un esempio di sistema elettorale che fallisce questo criterio è il sistema di voto in cui si vota per i candidati che non si vogliono eleggere, ossia il voto di antipluralità[^1].
 Facciamo un esempio:
 
 | **Numero di elettori** | **Ordine di preferenza** | **Veto assegnato (ultima scelta)** |
@@ -53,7 +53,7 @@ La maggioranza formata da $A$ e $B$ è preferita a $C$ nel 60% dei casi, tuttavi
 
 > Il candidato eletto deve essere in grado di vincere in uno scontro diretto con tutti gli altri candidati.
 
-Da [[Il dilemma democratico#I paradossi nei processi di decisione|Il dilemma democratico]], sappiamo che non sempre esiste un vincitore di Condorcet. Anche quando c'è, non è detto che il maggioritario lo scelga, come accade nell'esempio precedente. Anche sistemi più complessi, come l'[IRV](https://en.wikipedia.org/wiki/Instant-runoff_voting), falliscono questo criterio: prendiamo come esempio una situazione con quattro candidati e cento elettori:
+Da [[Il dilemma democratico#I paradossi nei processi di decisione|Il dilemma democratico]], sappiamo che non sempre esiste un vincitore di Condorcet. Anche quando c'è, non è detto che il maggioritario lo scelga, come accade nell'esempio precedente. Anche sistemi più complessi, come l'IRV[^1], falliscono questo criterio: prendiamo come esempio una situazione con quattro candidati e cento elettori:
 
 | **Quota elettori** | **Ordine di preferenza** |
 | ------------------ | ------------------------ |
@@ -80,7 +80,7 @@ Prendiamo come esempio una situazione di tre candidati e cento elettori con il s
 
 Nonostante $A$ sia preferito a $B$ unanimemente, a seconda di come il sistema elettorale gestisce lo spareggio, $B$ potrebbe vincere.
 
-## Criterio di appartenenza all'insieme di Smith
+## Criterio di appartenenza all'insieme di Smith[^2]
 
 > Il vincitore delle elezioni appartiene all'insieme di Smith, ossia il più piccolo insieme tale che per ogni confronto diretto tra due candidati, vince sempre un candidato contenuto nell'insieme.
 
@@ -93,7 +93,7 @@ Essendo l'insieme contenente solo il vincitore di Condorcet un esempio di insiem
 | **Gruppo 3** | **6**        | $C > B > A > D$               |
 | **Gruppo 4** | **10**       | $D > C > A > B$               |
 
-L'insieme di Smith è $\{ A,B,C\}$ , ma $D$ è il vincitore delle elezioni (con il sistema maggioritario).
+L'insieme di Smith è $\{C\}$ (infatti $C$ batte $A$ per 24–9, $B$ per 25–8 e $D$ per 23–10), ma $D$ è il vincitore delle elezioni (con il sistema maggioritario).
 
 ## Monotonicità
 
@@ -153,3 +153,7 @@ Anche questo criterio non è rispettato dall'IRV (diversamente dalla monotonicit
 > Un elettore non ha incentivi a votare per qualcuno che non sia il suo candidato preferito
 
 Nessuno dei sistemi di voto che abbiamo visto finora è in grado di soddisfare questo criterio in generale (con tre o più candidati), inclusa l'antipluralità. Tuttavia, nelle elezioni reali, la manipolazione delle preferenze è così complessa che non è possibile stabilire a priori cosa convenga votare se si utilizza un sistema di voto resistente alla manipolazione (Vedi [[Il dilemma democratico]]).
+
+[^1]: Pacuit, E. (2019). Voting methods. In E. N. Zalta (A cura di), *The Stanford encyclopedia of philosophy*. Stanford University. https://plato.stanford.edu/entries/voting-methods/
+
+[^2]: Smith, J. H. (1973). Aggregation of preferences with variable electorate. *Econometrica*, *41*(6), 1027–1041. https://doi.org/10.2307/1914033

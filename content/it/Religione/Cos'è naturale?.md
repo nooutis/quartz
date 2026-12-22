@@ -2,7 +2,7 @@
 publish: true
 title: Cos'è naturale?
 created: 2026-11-12T14:05:52.639Z
-modified: 2026-12-22T15:55:13.968Z
+modified: 2026-12-22T16:23:37.568Z
 tags:
   - philosophy
   - politics
@@ -30,11 +30,11 @@ Questo non significa che non abbia mai senso distinguere tra ciò che nasce dall
 
 ## Gli stati naturali
 Il vero uso politico del concetto di natura nasce nel passaggio indebito dal valore descrittivo a quello normativo rendendo il concetto di innaturalità di carattere puramente morale: ciò che non accade in natura è considerato come inaccettabile, mentre ciò che vi appartiene è considerato lecito.
-Questo salto logico prende il nome di “fallacia naturalistica”, ossia dedurre ciò che deve essere da ciò che è[^1][^2]. 
+Questo salto logico prende il nome di "fallacia naturalistica", ossia dedurre ciò che deve essere da ciò che è[^1][^2]. 
 Questo errore procede in due fasi, ossia quella di considerare naturali cose che non appartengono al comportamento umano da sempre come se non fossero dipendenti dalla cultura e dalla società e quella di ridurre il concetto di bontà a una proprietà naturale. Il risultato è l'applicazione di una volontà teleologica nascondendola dietro al buonsenso.
 
 ## La naturalizzazione
-Nel corso della storia, le classi dominanti hanno sistematicamente reso naturali le istituzioni sociali per renderle inattaccabili. Se un assetto sociale è considerato una legge di natura, non è possibile criticarlo o riformarlo e ogni tentativo di sovvertirlo diventa folle e autodistruttivo: la biologia determina alcune caratteristiche dell'essere umano, ma non determina le strutture sociali ed economiche costruite sulle fisiologiche differenze tra gli individui. Tale comportamento scaturisce anche dalla tendenza dell'essere umano ad attribuire un valore eterno e immutabile al proprio contesto di vita. Molti fenomeni che oggi sono considerati come leggi di natura, hanno un'origine molto più vicina nel tempo e spesso sono prettamente locali, spesso legata all'epoca vittoriana, come, ad esempio, la famiglia nucleare, alcuni ruoli di genere, molte tradizioni culturali, il modo in cui la giornata lavorativa è organizzata e addirittura i piatti che si mangiano.
+Nel corso della storia, le classi dominanti hanno sistematicamente reso naturali le istituzioni sociali per renderle inattaccabili. Se un assetto sociale è considerato una legge di natura, non è possibile criticarlo o riformarlo e ogni tentativo di sovvertirlo diventa folle e autodistruttivo: la biologia determina alcune caratteristiche dell'essere umano, ma non determina le strutture sociali ed economiche costruite sulle fisiologiche differenze tra gli individui. Tale comportamento scaturisce anche dalla tendenza dell'essere umano ad attribuire un valore eterno e immutabile al proprio contesto di vita. Molti fenomeni che oggi sono considerati come leggi di natura, hanno un'origine molto più vicina nel tempo e spesso sono prettamente locali, spesso legata all'epoca vittoriana, come, ad esempio, l'ideale borghese della famiglia nucleare, alcuni ruoli di genere, molte tradizioni culturali, il modo in cui la giornata lavorativa è organizzata e addirittura i piatti che si mangiano.
 ### Natura e Cultura
 Uno dei motivi per cui è più importante viaggiare e conoscere altre culture è proprio questo: decostruire la propria visione della natura, ammettendo la contingenza dei propri costumi. Quasi nulla di ciò che gli esseri umani esperiscono è dato da elementi di carattere biologico o fisico, ma è il risultato di un'interazione complessa tra caratteristiche fisiche, ambientali e culturali. 
 

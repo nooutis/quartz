@@ -2,7 +2,7 @@
 publish: true
 title: Paradoxes and Criteria of Electoral Systems
 created: 2026-08-19T16:59:47.231Z
-modified: 2026-12-22T15:54:56.953Z
+modified: 2026-12-22T16:22:45.593Z
 tags:
   - democracy
   - economy
@@ -20,9 +20,9 @@ As demonstrated in the article [[Democratic dilemma]], there are no electoral sy
   
 > If a candidate is the preferred choice of the majority of voters, then that candidate should be elected.  
   
-An example of an electoral system that fails to meet this criterion is a voting system where voters cast ballots for candidates they do not want to elect, known as [anti-plurality voting](https://en.wikipedia.org/wiki/Anti-plurality_voting).  
+An example of an electoral system that fails to meet this criterion is a voting system where voters cast ballots for candidates they do not want to elect, known as anti-plurality voting[^1].  
   
-Let's consider an example:  
+Let’s consider an example:  
   
 | **Number of Voters** | **Order of Preference** | **Vote Assigned (Last Choice)** |  
 | ---------------------- | ------------------------ | ---------------------------------- |  
@@ -55,7 +55,7 @@ The majority, consisting of A and B, is preferred to C in 60% of cases; however,
   
 > The elected candidate must be able to win in a head-to-head contest with all other candidates.  
   
-From [[Democratic dilemma#Paradoxes in Decision-Making Processes|Democratic dilemma]], we know that a Condorcet winner does not always exist. Even when one does exist, plurality voting does not necessarily choose that winner, as seen in the previous example. Even more complex systems, such as [IRV](https://en.wikipedia.org/wiki/Instant-runoff_voting), fail to meet this criterion. Consider a situation with four candidates and one hundred voters:  
+From [[Democratic dilemma#Paradoxes in Decision-Making Processes|Democratic dilemma]], we know that a Condorcet winner does not always exist. Even when one does exist, plurality voting does not necessarily choose that winner, as seen in the previous example. Even more complex systems, such as IRV[^1], fail to meet this criterion. Consider a situation with four candidates and one hundred voters:  
   
 | **Percentage of Voters** | **Order of Preference** |  
 | ------------------ | ------------------------ |  
@@ -84,11 +84,11 @@ Consider a situation with three candidates and one hundred voters using an anti-
   
 Even though A is preferred to B unanimously, depending on how the electoral system handles tiebreakers, B could win.  
   
-## Smith's Set Criterion
+## Smith’s Set Criterion[^2]
   
-> The election winner belongs to Smith's set, which is the smallest set such that for every head-to-head comparison between two candidates, a candidate within the set always wins.  
+> The election winner belongs to Smith’s set, which is the smallest set such that for every head-to-head comparison between two candidates, a candidate within the set always wins.  
   
-Since a set containing only the Condorcet winner is an example of Smith's set, the [[#Condorcet Winner Criterion|Condorcet Winner Criterion]] is implied by this criterion. Consider an example with four candidates and 33 voters:  
+Since a set containing only the Condorcet winner is an example of Smith’s set, the [[#Condorcet Winner Criterion|Condorcet Winner Criterion]] is implied by this criterion. Consider an example with four candidates and 33 voters:  
   
 | **Group** | **Voters** | **Order of Preference** |  
 | ------------ | ------------ | ----------------------------- |  
@@ -97,7 +97,7 @@ Since a set containing only the Condorcet winner is an example of Smith's set, t
 | **Group 3** | **6** | $C > B > A > D$ |  
 | **Group 4** | **10** | $D > C > A > B$ |  
   
-Smith's set is {A, B, C}, but D wins the election (under plurality voting).  
+Smith’s set is {C} (since C defeats A 24–9, B 25–8, and D 23–10), but D wins the election (under plurality voting).  
   
 ## Monotonicity  
   
@@ -154,7 +154,7 @@ Therefore, B wins the election, even though they lose in both districts when con
   
 > Adding new voters who rank the winning candidate first (or above all others) should not cause that candidate to lose the election.  
   
-This criterion is also not met by IRV (unlike monotonicity, here existing voters' preferences do not change; new voters are added. For the non-monotonicity example, see [[How should we vote?]]).  
+This criterion is also not met by IRV (unlike monotonicity, here existing voters’ preferences do not change; new voters are added. For the non-monotonicity example, see [[How should we vote?]]).  
   
 ## Sincere Voting  
   
@@ -162,4 +162,6 @@ This criterion is also not met by IRV (unlike monotonicity, here existing voters
   
 None of the voting systems we have examined so far satisfy this criterion in general (with three or more candidates), including anti-plurality. However, in real-world elections, manipulating preferences is so complex that it is impossible to determine in advance what is advantageous when using a voting system designed to resist manipulation (See [[Democratic dilemma]]).  
   
-[^1]: Wikipedia. (n.d.). *Plurality voting*. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/Plurality_voting  
+[^1]: Pacuit, E. (2019). Voting methods. In E. N. Zalta (Ed.), *The Stanford encyclopedia of philosophy*. Stanford University. https://plato.stanford.edu/entries/voting-methods/
+
+[^2]: Smith, J. H. (1973). Aggregation of preferences with variable electorate. *Econometrica*, *41*(6), 1027–1041. https://doi.org/10.2307/1914033  

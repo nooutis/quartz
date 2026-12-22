@@ -2,7 +2,7 @@
 publish: true
 title: Theodicy
 created: 2026-12-09T19:05:25.061Z
-modified: 2026-12-22T15:55:06.849Z
+modified: 2026-12-22T16:23:44.176Z
 tags:
   - philosophy
   - religion
@@ -24,7 +24,7 @@ Avicenna takes up the Neoplatonic idea of evil as privation within a metaphysics
 ### Karma and Theodicy in Indian Traditions
 In Indian traditions, the problem is linked to the doctrine of karma and the cycle of reincarnation. In Vedānta, the Brahmasūtras and Śaṅkara’s commentary address the idea that a creator God is partial and cruel due to inequalities among humans[^8]: God acts like rain, which is the same for all seeds; what sprouts depends on each individual’s past actions, in a process without a beginning in time. The moral responsibility for suffering thus falls on finite agents, making social and existential hierarchies appear as a direct consequence of merits accumulated over time. In classical Buddhism, however, since there is no omnipotent creator God, the problem of evil does not exist: suffering must be understood in terms of its causes and can be eliminated.
 ## The Modern Age
-The term “theodicy” was coined in the 18th century by Leibniz[^9]: he distinguishes between metaphysical evil (the imperfection of finite creatures), physical evil (suffering), and moral evil (sin), and argues that God created the best of all possible worlds, in which order and the overall good prevail over the evils inevitably connected to the limitations of creation. In contrast to Leibniz’s doctrine, Hume revisits the Epicurean trilemma to assert the impossibility of proving the existence of an omnipotent and benevolent God according to human standards[^10]. Finally, Kant declares the failure of all doctrinal theodicies, arguing that human reason cannot reconcile divine wisdom with the experience of evil; instead, he elevates the authentic theodicy, determined by the sincere relationship of human conscience to suffering; the only legitimate response is practical, grounded in moral action[^11].
+The term “theodicy” was coined by Leibniz in the late 17th century (and popularized in his 1710 *Theodicy*)[^9]: he distinguishes between metaphysical evil (the imperfection of finite creatures), physical evil (suffering), and moral evil (sin), and argues that God created the best of all possible worlds, in which order and the overall good prevail over the evils inevitably connected to the limitations of creation. In contrast to Leibniz’s doctrine, Hume revisits the Epicurean trilemma to assert the impossibility of proving the existence of an omnipotent and benevolent God according to human standards[^10]. Finally, Kant declares the failure of all doctrinal theodicies, arguing that human reason cannot reconcile divine wisdom with the experience of evil; instead, he elevates the authentic theodicy, determined by the sincere relationship of human conscience to suffering; the only legitimate response is practical, grounded in moral action[^11].
 ## The Twentieth Century
 In the face of world wars, totalitarianism, and genocide, it becomes difficult to justify the suffering of the innocent as a necessary price for a greater good. Hans Jonas thus proposes resolving the Epicurean trilemma by renouncing divine omnipotence. Drawing on the Kabbalistic concept of tzimtzum (self-limitation), he envisions a God who, having created the world, leaves it to human freedom, withdraws, and becomes one with the world, leaving it to human beings to prevent evil[^12].
 ## Conclusions

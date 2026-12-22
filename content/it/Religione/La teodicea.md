@@ -2,7 +2,7 @@
 publish: true
 title: La teodicea
 created: 2026-11-25T21:06:53.803Z
-modified: 2026-12-22T15:55:13.968Z
+modified: 2026-12-22T16:23:37.586Z
 tags:
   - philosophy
   - religion
@@ -24,7 +24,7 @@ Avicenna riprende l'idea neoplatonica del male come privazione dentro ad una met
 ### Karma e teodicea nelle tradizioni indiane
 Nelle tradizioni dell'India, il problema si lega alla dottrina del karma e al ciclo della reincarnazione. Nel Vedānta, i Brahmasūtra e il commento di Śaṅkara affrontano l'idea che un Dio creatore sia parziale e crudele a causa delle disuguaglianze degli uomini[^8]: Dio agisce come la pioggia, uguale per tutti i semi: ciò che germoglia dipende dalle azioni passate di ciascun individuo, in un processo privo di inizio nel tempo. La responsabilità morale della sofferenza ricade così su agenti finiti, facendo apparire le gerarchie sociali ed esistenziali come una conseguenza diretta dei meriti accumulati nel tempo. Nel buddhismo classico, invece, non essendoci un Dio creatore onnipotente, il problema del male non esiste: la sofferenza va compresa nelle sue cause e può essere eliminata.
 ## L'età moderna
-Il termine "teodicea" è stato coniato nel Settecento da Leibniz[^9]: egli distingue tra male metafisico (imperfezione delle creature finite), male fisico (la sofferenza) e male morale (il peccato) e sostiene che Dio abbia creato il migliore dei mondi possibili, in cui l'ordine e il bene complessivo prevalgono sui mali inevitabilmente connessi ai limiti della creazione. In contrasto alla dottrina di Leibniz, Hume riprende il trilemma epicureo per affermare l'impossibilità di dimostrare l'esistenza di un Dio onnipotente e benevolo secondo i canoni umani[^10]. Infine Kant dichiara il fallimento di ogni teodicea dottrinale, sostenendo che la ragione umana non possa conciliare la saggezza divina con l'esperienza del male, elevando invece la teodicea autentica, determinata dal rapporto sincero della coscienza umana con la sofferenza; l'unica risposta legittima è pratica, fondata sull'agire morale[^11].
+Il termine "teodicea" fu coniato a fine Seicento da Leibniz (che lo rese celebre con i suoi *Saggi di teodicea* del 1710)[^9]: egli distingue tra male metafisico (imperfezione delle creature finite), male fisico (la sofferenza) e male morale (il peccato) e sostiene che Dio abbia creato il migliore dei mondi possibili, in cui l'ordine e il bene complessivo prevalgono sui mali inevitabilmente connessi ai limiti della creazione. In contrasto alla dottrina di Leibniz, Hume riprende il trilemma epicureo per affermare l'impossibilità di dimostrare l'esistenza di un Dio onnipotente e benevolo secondo i canoni umani[^10]. Infine Kant dichiara il fallimento di ogni teodicea dottrinale, sostenendo che la ragione umana non possa conciliare la saggezza divina con l'esperienza del male, elevando invece la teodicea autentica, determinata dal rapporto sincero della coscienza umana con la sofferenza; l'unica risposta legittima è pratica, fondata sull'agire morale[^11].
 ## Il Novecento
 Davanti alle guerre mondiali, ai totalitarismi e ai genocidi, diventa difficile giustificare la sofferenza innocente come prezzo necessario per un bene superiore. Hans Jonas propone così di risolvere il trilemma epicureo rinunciando all'onnipotenza divina. Riprendendo il concetto cabalistico della tzimtzum (autolimitazione), immagina un Dio che, creato il mondo, lo lascia alla libertà umana, si ritrae e diviene insieme al mondo, lasciando all'essere umano il compito di impedire il male[^12]. 
 
@@ -35,9 +35,9 @@ La giustificazione di Dio davanti al male è ancora oggi un tema centrale nella 
 
 [^2]: Plotino. (1966). *Ennead I* (Trattato I.8, "Sull'origine dei mali", §§ 3–4, 10; A. H. Armstrong, Trad.). Harvard University Press. (Opera originale pubblicata ca. 268–270 d.C.)
 
-[^3]: Agostino. (2010). On free will (R. J. Teske, Trad.). In B. Ramsey (Cur.), *On the free choice of the will, on grace and free choice, and other writings* (pp. 3–126). New City Press. (Opera originale pubblicata ca. 388–395 d.C.) — Passo: 2.19.53.
+[^3]: Agostino. (2010). On free will (R. J. Teske, Trad.). In B. Ramsey (A cura di), *On the free choice of the will, on grace and free choice, and other writings* (pp. 3–126). New City Press. (Opera originale pubblicata ca. 388–395 d.C.) — Passo: 2.19.53.
 
-[^4]: Agostino. (1999). On rebuke and grace (R. J. Teske, Trad.). In R. J. Teske (Cur.), *Answer to the Pelagians, IV: To the monks of Hadrumetum and Provence* (pp. 109–145). New City Press. (Opera originale pubblicata ca. 426–427 d.C.) — Passo: 2.3–4.
+[^4]: Agostino. (1999). On rebuke and grace (R. J. Teske, Trad.). In R. J. Teske (A cura di), *Answer to the Pelagians, IV: To the monks of Hadrumetum and Provence* (pp. 109–145). New City Press. (Opera originale pubblicata ca. 426–427 d.C.) — Passo: 2.3–4.
 
 [^5]: Tommaso d'Aquino. (1947). *Summa theologiae* (Fathers of the English Dominican Province, Trad.). Benziger Brothers. (Opera originale pubblicata ca. 1266–1273) — Passo: I, q. 2, a. 3, ad 1; I, q. 19, a. 9; I, q. 48, a. 3.
 
