@@ -2,7 +2,7 @@
 publish: true
 title: Il dilemma democratico
 created: 2026-05-20T15:57:50.875Z
-modified: 2026-12-08T19:04:13.042Z
+modified: 2026-12-22T15:55:13.966Z
 tags:
   - democracy
   - math
@@ -20,7 +20,7 @@ tags:
 
 ## Cosa è la democrazia?
 
-È necessario, come prima cosa, chiarire cosa sia la democrazia: in generale, è un termine ombrello che identifica diversi ordinamenti politici e sociali, caratterizzati dalla partecipazione di tutti i membri di una comunità alla gestione del potere, sia esso politico, economico, familiare o di altro tipo. Il termine nasce in contesto esclusivamente politico, ma si è successivamente espanso fino a comprendere qualsiasi contesto sociale[^2][^3]: si parla quindi di democrazia economica, democrazia sul posto di lavoro e di pedagogia democratica.[^4][^5]. Prima di esaminare i limiti dei processi decisionali democratici, è importante spiegare il motivo per cui sono necessari e preferibili: fondamentalmente, la democrazia ha due vantaggi rispetto ad altre forme di governo: esse tendono ad essere più giuste e funzionare meglio. Riprendendo la prospettiva di John Rawls, è possibile considerare la democrazia come intrinsecamente giusta perché attua l’uguaglianza formale e politica dei cittadini,  permettendo agli stessi di partecipare alla creazione delle norme a cui sono sottoposti: partendo dal presupposto che gli esseri umani siano uguali nei diritti e che una società sia giusta quando gli individui raggiungono un accordo astraendosi da ogni interesse particolare, individuale o privato, si raggiunge la conclusione che è possibile parlare di giustizia solo quando la partecipazione è collettiva. Per quanto riguarda la funzionalità, la presenza di forti istituzioni democratiche è correlata a minori tassi di corruzione, a prosperità economica e a una maggiore qualità della vita.[^6][^7] . Esiste anche una questione di stabilità: le democrazie ben consolidate tendono a essere più stabili rispetto a altre forme di governo: il riferimento non è tanto alla longevità dei governi o alla loro omogeneità ideologica, quanto piuttosto al fatto che le democrazie, quando ben consolidate, tendono a mantenere le proprie caratteristiche strutturali anche in periodi di crisi. In particolare vale una relazione simile a quella di un ferro di cavallo: le autocrazie più spietate, spesso economicamente legate alla produzione di materie prime, tendono ad essere stabili insieme alle democrazie più consolidate, mentre i regimi intermedi tendono a essere più instabili e ad avere cambiamenti strutturali più frequenti.[^8]
+È necessario, come prima cosa, chiarire cosa sia la democrazia: in generale, è un termine ombrello che identifica diversi ordinamenti politici e sociali, caratterizzati dalla partecipazione di tutti i membri di una comunità alla gestione del potere, sia esso politico, economico, familiare o di altro tipo. Il termine nasce in contesto esclusivamente politico, ma si è successivamente espanso fino a comprendere qualsiasi contesto sociale[^1][^2]: si parla quindi di democrazia economica, democrazia sul posto di lavoro e di pedagogia democratica.[^3][^4]. Prima di esaminare i limiti dei processi decisionali democratici, è importante spiegare il motivo per cui sono necessari e preferibili: fondamentalmente, la democrazia ha due vantaggi rispetto ad altre forme di governo: esse tendono ad essere più giuste e funzionare meglio. Riprendendo la prospettiva di John Rawls, è possibile considerare la democrazia come intrinsecamente giusta perché attua l'uguaglianza formale e politica dei cittadini,  permettendo agli stessi di partecipare alla creazione delle norme a cui sono sottoposti: partendo dal presupposto che gli esseri umani siano uguali nei diritti e che una società sia giusta quando gli individui raggiungono un accordo astraendosi da ogni interesse particolare, individuale o privato, si raggiunge la conclusione che è possibile parlare di giustizia solo quando la partecipazione è collettiva. Per quanto riguarda la funzionalità, la presenza di forti istituzioni democratiche è correlata a minori tassi di corruzione, a prosperità economica e a una maggiore qualità della vita.[^5][^6] . Esiste anche una questione di stabilità: le democrazie ben consolidate tendono a essere più stabili rispetto a altre forme di governo: il riferimento non è tanto alla longevità dei governi o alla loro omogeneità ideologica, quanto piuttosto al fatto che le democrazie, quando ben consolidate, tendono a mantenere le proprie caratteristiche strutturali anche in periodi di crisi. In particolare vale una relazione simile a quella di un ferro di cavallo: le autocrazie più spietate, spesso economicamente legate alla produzione di materie prime, tendono ad essere stabili insieme alle democrazie più consolidate, mentre i regimi intermedi tendono a essere più instabili e ad avere cambiamenti strutturali più frequenti.[^7]
 Nell'ambito dell'organizzazione politica, esistono principalmente due forme in cui si può implementare il processo decisionale democratico:
 1. La democrazia rappresentativa, in cui gli elettori utilizzano processi decisionali per scegliere i propri rappresentanti, che possono avere più o meno libertà di azione in base al sistema di riferimento.
 2. La democrazia diretta, in cui gli elettori partecipano direttamente al processo decisionale, senza intermediari, utilizzando strumenti come il referendum.
@@ -35,7 +35,7 @@ Se valutiamo la qualità di un sistema politico in base alla sua capacità di or
 
 In parole semplici, un ordinamento totale consiste, per ogni elettore, in una lista di preferenze di candidati
 
-In questo caso è possibile che il risultato delle elezioni dipenda interamente dall’ordine in cui sono presentate le votazioni. Facciamo un esempio con tre elettori e tre candidati:
+In questo caso è possibile che il risultato delle elezioni dipenda interamente dall'ordine in cui sono presentate le votazioni. Facciamo un esempio con tre elettori e tre candidati:
 
 | Elettore | Prima scelta | Seconda scelta | Terza scelta |
 | -------- | ------------ | -------------- | ------------ |
@@ -43,7 +43,7 @@ In questo caso è possibile che il risultato delle elezioni dipenda interamente 
 | $B$      | $Y$          | $Z$            | $X$          |
 | $C$      | $Z$          | $X$            | $Y$          |
 
-La maggioranza preferisce $X$ a $Y$ ($A$ e $C$ contro $B$), $Y$ a $Z$ ($A$ e $B$ contro $C$) e infine $Z$ a $X$ ($B$ e $C$ contro $A$). Mettendo insieme queste informazioni si ottiene l’assurda relazione per cui $X$ è meglio di $Y$, che è meglio di $Z$, che è meglio di $X$. Non esiste quindi un vincitore assoluto e il risultato finale dipende da una scelta arbitraria, come ad esempio l'ordine di spoglio dei voti. 
+La maggioranza preferisce $X$ a $Y$ ($A$ e $C$ contro $B$), $Y$ a $Z$ ($A$ e $B$ contro $C$) e infine $Z$ a $X$ ($B$ e $C$ contro $A$). Mettendo insieme queste informazioni si ottiene l'assurda relazione per cui $X$ è meglio di $Y$, che è meglio di $Z$, che è meglio di $X$. Non esiste quindi un vincitore assoluto e il risultato finale dipende da una scelta arbitraria, come ad esempio l'ordine di spoglio dei voti. 
 
 ### Il teorema di impossibilità di Arrow
 
@@ -58,7 +58,7 @@ Ancora più sorprendente è il teorema di impossibilità di Arrow: ponendo quatt
 
 Dimostriamolo prendendo in considerazione di avere: 
 - un insieme di elettori $N = \{1,2,\dots,n\}$ con $n \geq 2$ ;
-- un insieme di candidati $X$ contenente almeno $4$ elementi
+- un insieme di candidati $X$ contenente almeno $3$ elementi
 Consideriamo un candidato, $b \in X$ e supponiamo che ogni elettore abbia posto $b$ in fondo alla propria lista di preferenze. Ne deduciamo che $b$ deve essere in fondo alla lista di preferenze (2). Ora supponiamo che $b$ passi dal fondo al primo posto nella lista di preferenze per ogni elettore, uno a uno, finché, arrivati all'elettore $n$, la proprietà (2) fa in modo che $b$ sia il candidato preferito dal sistema elettorale.
 
 Sappiamo quindi che esiste un singolo elettore, che chiamiamo $k$, che rappresenta il pivot di questo processo: è, cioè, l'elettore dopo cui $b$ passa a essere il candidato preferito dal sistema elettorale.
@@ -72,21 +72,21 @@ il votante $k$ cambia le sue preferenze in modo tale da avere la seguente catena
 
 Valutiamo le preferenze della società nel **Profilo 3**:
 Per (3), abbiamo che la società preferisce $a$ a $b$: 
-- infatti abbiamo le stesse preferente relative del **Profilo 1**; 
+- infatti abbiamo le stesse preferenze relative del **Profilo 1**; 
 
 la società preferisce $b$ a $c$: 
-- infatti abbiamo le stesse preferente relative del **Profilo 2**;
+- infatti abbiamo le stesse preferenze relative del **Profilo 2**;
 
 Per la transitività, abbiamo che la società preferisce $a$ a $c$. 
 
-Non abbiamo imposto ipotesi sulla posizione di $a$ e $c$ nelle liste di preferenze degli elettori diversi da $k$, quindi la scelta della società dipende interamente da $k$, ossia $k$ è un dittatore per le coppie che non includono $b$. Dato che $b$ è stato scelto arbitrariamente, possiamo ripetere il questo processo con $c$, trovando un nuovo pivot $k'$. Ripercorrendo lo stesso ragionamento, abbiamo che $k'$ è un dittatore sulla coppie che escludono $c$. Visto che esistono delle coppie che non includono né $b$ né $c$, il dittatore $k$ e $k'$ coincidono: non possono esistere due dittatori contemporaneamente.
+Non abbiamo imposto ipotesi sulla posizione di $a$ e $c$ nelle liste di preferenze degli elettori diversi da $k$, quindi la scelta della società dipende interamente da $k$, ossia $k$ è un dittatore per le coppie che non includono $b$. Dato che $b$ è stato scelto arbitrariamente, possiamo ripetere questo processo con $c$, trovando un nuovo pivot $k'$. Ripercorrendo lo stesso ragionamento, abbiamo che $k'$ è un dittatore sulle coppie che escludono $c$. Visto che esistono delle coppie che non includono né $b$ né $c$, il dittatore $k$ e $k'$ coincidono: non possono esistere due dittatori contemporaneamente.
 ### Teorema di Gibbard-Satterthwaite
  
 Questa limitazione teorica è ancora più profonda di quanto il teorema di Arrow suggerisca: un teorema successivo, il teorema di Gibbard-Satterthwaite, mostra che l'unico sistema elettorale non manipolabile è di tipo dittatoriale. Per evitare di appesantire eccessivamente il discorso, mi limito a citare i passaggi della dimostrazione:
 
 #### Bozza di dimostrazione
 
-Come prima cosa si dimostra che la proprietà di non manipolabilità implica la monoticità: se un'alternativa $x$ vince sotto il profilo $P$. e uno o più elettori migliorano la posizione di $x$ senza modificare le altre, allora $x$ deve continuare a vincere. Da questo deriviamo che se tutti gli elettori concordano, allora la scelta è obbligata. Da qui si può dimostrare che esiste un dittatore locale, che può essere poi esteso all'essere un dittatore globale.
+Come prima cosa si dimostra che la proprietà di non manipolabilità implica la monotonicità: se un'alternativa $x$ vince sotto il profilo $P$ e uno o più elettori migliorano la posizione di $x$ senza modificare le altre, allora $x$ deve continuare a vincere. Da questo deriviamo che se tutti gli elettori concordano, allora la scelta è obbligata. Da qui si può dimostrare che esiste un dittatore locale, che può essere poi esteso all'essere un dittatore globale.
 
 ### Teorema di Gibbard
 
@@ -98,20 +98,20 @@ Per concludere questa sezione sui problemi strutturali della democrazia, conside
 
 ## Quanto sono importanti questi limiti?
 
-Il teorema di Gibbard ci dà un limite importante a ciò che permette di fare un sistema elettorale, ma bisogna anche considerare la quantità di informazioni necessarie per manipolarlo: una cosa è manipolare un voto con tre candidati e tre elettori, uno dei casi più semplici, un’altra cosa è manipolare elezioni in cui ci sono decine di candidati e milioni di elettori, come nel caso delle democrazie contemporanee. La difficoltà, non è, in realtà, di carattere puramente computazionale, ma immaginando che ci sia un manipolatore, esso dovrebbe ottenere le intenzioni di voto sincere di milioni di elettori, operazione resa più difficile, volontariamente, attraverso il meccanismo del voto segreto.
+Il teorema di Gibbard ci dà un limite importante a ciò che permette di fare un sistema elettorale, ma bisogna anche considerare la quantità di informazioni necessarie per manipolarlo: una cosa è manipolare un voto con tre candidati e tre elettori, uno dei casi più semplici, un'altra cosa è manipolare elezioni in cui ci sono decine di candidati e milioni di elettori, come nel caso delle democrazie contemporanee. La difficoltà, non è, in realtà, di carattere puramente computazionale, ma immaginando che ci sia un manipolatore, esso dovrebbe ottenere le intenzioni di voto sincere di milioni di elettori, operazione resa più difficile, volontariamente, attraverso il meccanismo del voto segreto.
 In ogni caso bisogna considerare che , anche se non esiste la perfezione matematica, i sistemi elettorali possono e devono essere migliorati: sistemi elettorali come il collegio  elettorale  statunitense,  costruito per favorire i Repubblicani, il complesso sistema elettorale francese, costruito per favorire l'establishment liberale di centro-destra e i collegi uninominali del Regno Unito, sono solo alcuni esempi dei pessimi sistemi elettorali che esistono ancora oggi e che sono stati costruiti per favorire gli interessi di gruppi di potere e non per garantire la rappresentanza dei cittadini. Si potrebbe argomentare che questi sistemi siano costruiti per creare un compromesso tra stabilità e rappresentanza, ma questo non giustifica il fatto che un candidato possa teoricamente vincere le elezioni con un quarto dei voti [(Stati Uniti)](https://www.npr.org/2016/11/02/500112248/how-to-win-the-presidency-with-27-percent-of-the-popular-vote), o che il partito più votato possa non essere il partito con più rappresentanti in parlamento [(Francia, 2024)](https://fr.wikipedia.org/wiki/Élections_législatives_françaises_de_2024), oppure che i risultati elettorali possano essere completamente diversi rispetto ai voti espressi dai cittadini [(Regno Unito, 2015)](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election#Results). 
 
 
-[^2]: Encyclopaedia Britannica. (n.d.). *Democracy*. Britannica. https://www.britannica.com/topic/democracy
+[^1]: Encyclopaedia Britannica. (s.d.). *Democracy*. Britannica. https://www.britannica.com/topic/democracy
 
-[^3]: Dimova, G. (2020). *Democracy beyond elections: Government accountability in the media age*. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-25294-6
+[^2]: Dimova, G. (2020). *Democracy beyond elections: Government accountability in the media age*. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-25294-6
 
-[^4]: Dewey, J. (2004). *Democrazia e educazione* (cap. 7; E. Agnoletti & P. Paduano, Trad.). Edizioni Anicia. (Opera originale pubblicata nel 1916). https://www.edizionianicia.it/prodotto/democrazia-e-educazione/
+[^3]: Dewey, J. (2004). *Democrazia e educazione* (cap. 7; E. Agnoletti & P. Paduano, Trad.). Edizioni Anicia. (Opera originale pubblicata nel 1916). https://www.edizionianicia.it/prodotto/democrazia-e-educazione/
 
-[^5]: Pateman, C. (1970). *Participation and democratic theory* (capp. 1–3). Cambridge University Press. https://www.cambridge.org/core/books/participation-and-democratic-theory/75E1EDCA6842303901349FB5D3B0F261
+[^4]: Pateman, C. (1970). *Participation and democratic theory* (capp. 1–3). Cambridge University Press. https://www.cambridge.org/core/books/participation-and-democratic-theory/75E1EDCA6842303901349FB5D3B0F261
 
-[^6]: Our World in Data. (n.d.). *Democracies tend to have lower levels of corruption*. https://ourworldindata.org/data-insights/democracies-tend-to-have-lower-levels-of-corruption
+[^5]: Our World in Data. (s.d.). *Democracies tend to have lower levels of corruption*. https://ourworldindata.org/data-insights/democracies-tend-to-have-lower-levels-of-corruption
 
-[^7]: Center for American Progress. (n.d.). *Democracies deliver better economic opportunities, rights, and health for their people*. https://www.americanprogress.org/article/democracies-deliver-better-economic-opportunities-rights-and-health-for-their-people/
+[^6]: Center for American Progress. (s.d.). *Democracies deliver better economic opportunities, rights, and health for their people*. https://www.americanprogress.org/article/democracies-deliver-better-economic-opportunities-rights-and-health-for-their-people/
 
-[^8]: Slinko, E., Bilyuga, S., Zinkina, J., & Korotayev, A. (2017). Regime type and political destabilization in cross-national perspective. *Cross-Cultural Research*, *51*(1), 26–50. https://doi.org/10.1177/1069397116676485
+[^7]: Slinko, E., Bilyuga, S., Zinkina, J., & Korotayev, A. (2017). Regime type and political destabilization in cross-national perspective. *Cross-Cultural Research*, *51*(1), 26–50. https://doi.org/10.1177/1069397116676485

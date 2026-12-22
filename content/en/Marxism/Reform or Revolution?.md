@@ -2,7 +2,7 @@
 publish: true
 title: Reform or Revolution?
 created: 2026-10-20T05:52:45.589Z
-modified: 2026-12-08T19:04:57.376Z
+modified: 2026-12-22T15:54:56.968Z
 tags:
   - philosophy
   - politics
@@ -10,9 +10,9 @@ tags:
   - marxism
 ---
 
-[[Reform or Revolution?|Italiano]]
+[[Riforma o rivoluzione?|Italiano]]
 
-The main goal of left-wing and far-left policies is to reduce—or completely eliminate—inequalities. [[The Roots of Inequality|While it is possible to radically alleviate gender and ethnic disparities]], it is impossible to eliminate economic disparities while remaining within capitalism; it is therefore necessary to understand how the system of production can be radically transformed. Historically, two paths have been proposed: reform and revolution. They differ in their relationship to legality and the continuity of the legal system: while reform is a process that takes place within institutions, revolution—even a nonviolent one—is extra-institutional. From a pragmatic perspective, neither path is always preferable to the other: the choice depends on historical circumstances, the political situation, and the expected outcomes. For example, revolution emerges as the only path when dealing with state apparatuses that are structurally unreformable: autocratic or authoritarian regimes in which the total absence of democratic channels and preventive repression preclude any form of gradualism, leaving the proletariat with “nothing to lose but their chains”[^2].
+The main goal of left-wing and far-left policies is to reduce—or completely eliminate—inequalities. [[The Roots of Inequalities|While it is possible to radically alleviate gender and ethnic disparities]], it is impossible to eliminate economic disparities while remaining within capitalism; it is therefore necessary to understand how the system of production can be radically transformed. Historically, two paths have been proposed: reform and revolution. They differ in their relationship to legality and the continuity of the legal system: while reform is a process that takes place within institutions, revolution—even a nonviolent one—is extra-institutional. From a pragmatic perspective, neither path is always preferable to the other: the choice depends on historical circumstances, the political situation, and the expected outcomes. For example, revolution emerges as the only path when dealing with state apparatuses that are structurally unreformable: autocratic or authoritarian regimes in which the total absence of democratic channels and preventive repression preclude any form of gradualism, leaving the proletariat with “nothing to lose but their chains”[^2].
 ## A Defense of Reforms
 In the history of Marxist thought, the relationship between gradualism and revolutionary rupture has constituted the main line of division. Democratic institutions and social-democratic structures can serve as a ground for political maturation. Social democracy can be an instrument of transition toward socialism when it opens up a subversive path by pursuing structural reforms capable of removing growing segments of the economy from the laws of the market, strengthening workers’ control over production processes, and sharpening class consciousness rather than numbing it[^1]. From this perspective, the reformist phase does not replace the revolution but constitutes its groundwork, exacerbating the contradictions within the democratic state until it reaches a breaking point. It follows that, where democratic space exists, parties aiming to overcome capitalism cannot take refuge in abstentionism: a presence within institutional spaces is necessary to use public prerogatives as a lever of power.
 

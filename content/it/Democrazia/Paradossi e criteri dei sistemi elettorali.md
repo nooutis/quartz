@@ -2,7 +2,7 @@
 publish: true
 title: Paradossi e criteri dei sistemi elettorali
 created: 2026-08-11T17:32:47.693Z
-modified: 2026-12-07T17:57:20.900Z
+modified: 2026-12-22T15:55:13.966Z
 tags:
   - democracy
   - politics
@@ -15,7 +15,7 @@ tags:
 
 # I risultati di un sistema imperfetto
 
-Come dimostrato nell'articolo [[Il dilemma democratico]], non esistono sistemi elettorali che possano essere manipolati; non abbiamo tuttavia visto nel dettaglio quali siano le manifestazioni pratiche di questo fenomeno. Passeremo ora in rassegna alcuni criteri che possono essere utilizzati per valutare l'efficacia di un sistema elettorale, con degli esempi di applicazione. 
+Come dimostrato nell'articolo [[Il dilemma democratico]], non esistono sistemi elettorali che non possano essere manipolati; non abbiamo tuttavia visto nel dettaglio quali siano le manifestazioni pratiche di questo fenomeno. Passeremo ora in rassegna alcuni criteri che possono essere utilizzati per valutare l'efficacia di un sistema elettorale, con degli esempi di applicazione. 
 
 ## Criterio della maggioranza
 
@@ -82,7 +82,7 @@ Nonostante $A$ sia preferito a $B$ unanimemente, a seconda di come il sistema el
 
 ## Criterio di appartenenza all'insieme di Smith
 
-> Il vincitore delle elezioni appartiene all'insieme di Smith, ossia il più piccolo insieme tale che per ogni confronto diretto tra due candidati, vince sempre un candidato contenuto nell’insieme.
+> Il vincitore delle elezioni appartiene all'insieme di Smith, ossia il più piccolo insieme tale che per ogni confronto diretto tra due candidati, vince sempre un candidato contenuto nell'insieme.
 
 Essendo l'insieme contenente solo il vincitore di Condorcet un esempio di insieme di Smith, [[#Criterio del vincitore di Condorcet|il criterio del vincitore di Condorcet]] è implicato da questo criterio. Facciamo un esempio con quattro candidati e 33 elettori:
 
@@ -93,7 +93,7 @@ Essendo l'insieme contenente solo il vincitore di Condorcet un esempio di insiem
 | **Gruppo 3** | **6**        | $C > B > A > D$               |
 | **Gruppo 4** | **10**       | $D > C > A > B$               |
 
-L'insieme di Smith è $\{ A,B,C\}$ , ma $D$ è il vincitore delle elezioni.
+L'insieme di Smith è $\{ A,B,C\}$ , ma $D$ è il vincitore delle elezioni (con il sistema maggioritario).
 
 ## Monotonicità
 
@@ -103,7 +103,7 @@ L'IRV è famosamente non monotonico. L'esempio è contenuto nell'articolo [[Come
 
 ## Consistenza
 
-> Se si uniscono due insiemi di preferenze in cui $A$ è preferito a $B$, allora il risultato delle elezioni con l'insieme unione come insieme di preferenze deve preferire $A$ a $B$.
+> Se in due insiemi di preferenze separati lo stesso candidato $A$ vince, allora $A$ deve vincere anche nell'elezione sull'unione dei due insiemi.
 
 L'IRV ha il difetto di non essere consistente. Ecco un esempio:
 
@@ -144,12 +144,12 @@ Quindi $B$ vince le elezioni, nonostante perda nei due collegi se separati.
 
 ## Criterio della Partecipazione
 
-> Il fatto di aumentare il numero di preferenze per un candidato non deve fare in modo che lo stesso perda le elezioni.
+> Aggiungere nuovi elettori che pongono il candidato vincente al primo posto (o al di sopra degli altri) non deve farlo diventare perdente.
 
-Come nel caso della monotonicità, questo criterio non è rispettato dall'IRV (vedi [[Come si dovrebbe votare?]]).
+Anche questo criterio non è rispettato dall'IRV (diversamente dalla monotonicità, qui non cambiano le preferenze degli elettori esistenti ma si aggiungono nuovi elettori; per l'esempio di non-monotonicità vedi [[Come si dovrebbe votare?]]).
 
 ## Voto sincero
 
-> Un elettore non ha incentivi a votare per qualcunno che non sia il suo candidato preferito
+> Un elettore non ha incentivi a votare per qualcuno che non sia il suo candidato preferito
 
-Tutti i sistemi di voto che abbiamo visto finora, ad eccezione dell'antipluralità, non sono in grado di soddisfare questo criterio. Tuttavia, nelle elezioni reali, la manipolazione delle preferenze è così complessa che non è possibile stabilire a priori cosa convenga votare se si utilizza un sistema di voto resistente alla manipolazione (Vedi [[Il dilemma democratico]]).
+Nessuno dei sistemi di voto che abbiamo visto finora è in grado di soddisfare questo criterio in generale (con tre o più candidati), inclusa l'antipluralità. Tuttavia, nelle elezioni reali, la manipolazione delle preferenze è così complessa che non è possibile stabilire a priori cosa convenga votare se si utilizza un sistema di voto resistente alla manipolazione (Vedi [[Il dilemma democratico]]).

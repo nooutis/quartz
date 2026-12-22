@@ -2,7 +2,7 @@
 publish: true
 title: Paradoxes on the Nature of God
 created: 2026-12-17T09:22:51.253Z
-modified: 2026-12-17T15:05:43.189Z
+modified: 2026-12-22T15:55:06.843Z
 tags:
   - philosophy
   - religion
@@ -20,18 +20,18 @@ If They can create such a boulder and lift it, then They are not omnipotent, bec
  The answer is, once again, to narrow the scope of omnipotence, defining it as the ability to perform any action consistent with the nature and will of the deity: in this way, God will act in a manner consistent with Their omnipotence, without renouncing it. There is also an opposing view, according to which God is capable of self-limitation, renouncing Their own omnipotence.
  However, this paradox raises other questions about the nature of God and, in particular, the relationship between their omnipotence, their omniscience, and temporality.
 ## Omnipotence without Foreknowledge
-To resolve the problem of [[theodicy]]—that is, to justify the compatibility between omniscience, omnipotence, benevolence, and the existence of evil—one proposal is to consider God’s omnipotence and omniscience in a more limited way, assuming that divine knowledge extends only to the past and present. Furthermore, this view implies God’s temporality, linking them to human temporal experience. Omnipotence, as understood thus far, implies omniscience: if God can perform any action consistent with their nature and will, then They must know everything that exists; otherwise, They would not be able to act upon it. However, there are also other forms of omnipotence that do not include omniscience.
+To resolve the problem of [[Theodicy]]—that is, to justify the compatibility between omniscience, omnipotence, benevolence, and the existence of evil—one proposal is to consider God’s omnipotence and omniscience in a more limited way, assuming that divine knowledge extends only to the past and present. Furthermore, this view implies God’s temporality, linking them to human temporal experience. Omnipotence, as understood thus far, implies omniscience: if God can perform any action consistent with their nature and will, then They must know everything that exists; otherwise, They would not be able to act upon it. However, there are also other forms of omnipotence that do not include omniscience.
 ## Omniscience
 If we wish to maintain omniscience in an absolute sense—that is, knowledge of every real or potential event—two conflicts arise.
 1. **Omniscience and free will**: If God knows every action a human being will perform in the future, then that action appears to have already been determined and is, for this reason, inevitable. This raises the question of whether such an action can be considered free. To resolve this apparent contradiction, the plane of knowledge is separated from that of determination.
-2. **Omniscience and omnipotence**: If God knows all future actions, then They are unable to perform actions that are inconsistent with His own knowledge. Furthermore, this also raises the question of how the content of divine knowledge is determined and which of the two attributes takes precedence. One solution to this problem is to introduce the timelessness of God: in this way, there is no past or future, but only an eternal present in which God knows every instant.
+2. **Omniscience and omnipotence**: If God knows all future actions, then They are unable to perform actions that are inconsistent with Their own knowledge. Furthermore, this also raises the question of how the content of divine knowledge is determined and which of the two attributes takes precedence. One solution to this problem is to introduce the timelessness of God: in this way, there is no past or future, but only an eternal present in which God knows every instant.
 ### Logical-Epistemic Paradoxes
 The first paradox to consider stems from the liar’s paradox: for example, in the case of the proposition “God does not know that this proposition is true,” if God knows it, then God knows a falsehood and, therefore, is not omniscient; whereas if God does not know it, then the proposition is true and They are not omniscient because They do not know a truth. In this case as well, the answer is to restrict the scope of the attribute in question.
-Furthermore, if God is omniscient, They cannot know what it means not to know something, since His knowledge, by definition, excludes the state of ignorance.
+Furthermore, if God is omniscient, They cannot know what it means not to know something, since Their knowledge, by definition, excludes the state of ignorance.
 > Can God experience ignorance?
 
 The issue can be resolved by restricting the scope of omniscience to the knowledge of all and only non-self-referential propositions. The fact that there is no set of all sets makes formalization difficult: if we consider the set of all truths, we see that every subset of it corresponds to a distinct truth, which violates Cantor’s theorem, according to which $|\mathcal{P}(X)| > |X|$[^2]. It is therefore not possible to formalize the set of all truths; instead, we must resort to other approaches.
-Other solutions include non-set-theoretic omniscience and the use of the hierarchy of languages: God knows every truth of level $n$ from the met language of level $n+1$ without comprehending propositions that speak of the totality of His own knowledge.
+Other solutions include non-set-theoretic omniscience and the use of the hierarchy of languages: God knows every truth of level $n$ from the metalanguage of level $n+1$ without comprehending propositions that speak of the totality of Their own knowledge.
 ## Descartes and God’s Absolute Omnipotence
 The most radical solution to the philosophical problems related to the nature of God is to regard logic as a creation of God, just like the physical world: it is directly dependent on Them, and God is in no way bound to abide by it [^1]. This solution resolves the problem of the two attributes but raises two new problems:
 

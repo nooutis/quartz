@@ -2,8 +2,9 @@
 publish: true
 title: Beyond the Median Voter Theorem
 created: 2026-11-12T08:04:06.640Z
-modified: 2026-11-25T21:06:53.801Z
+modified: 2026-12-22T15:54:56.934Z
 tags:
+  - democracy
   - philosophy
   - politics
   - economy
@@ -26,7 +27,7 @@ This view, though simplified and not exhaustive of political reality, has noneth
 
 Although the left has been the primary victim of the shift toward the center, radicalism works in both directions: the far right, in fact, has flourished in recent years through the radicalization of its positions. This success is based primarily on shifting the discourse from social issues to identity-based issues, such as security or tradition. It is interesting to note that this strategy does not work on the left, where radicalization on economic issues is far more effective than that centered on identity. This is because, while on the right, identity politics creates a cohesive and united group that opposes a marginalized minority, on the left it leads to hyper-fragmentation and alienates the working class and the masses.
 ## Against Ideological Purism
-The main risk facing those involved in left-wing politics is failing to come to terms with the fact that reality is unjust and that it is not possible to solve all the problems afflicting it within a single human lifetime. This gives rise to two tendencies: the first is to give up in the face of the world’s cruelty, and the second is to take refuge in ideological purism that allows for no compromise whatsoever. It is not necessary to lose one’s radicalism, which is, in fact, an essential element for gaining political power, as demonstrated by the crisis of European social democratic parties: [[The Perfect Electoral System|politics does not converge toward the center]][^1][^2], and is often driven by radical forces, both on the right and the left, whose role is to impose their political agenda. Compromise, when done correctly, does not mean losing one’s radicalism: [[Reform or Revolution?#In Defense of Reforms|institutional power is extremely important if it serves as a counterpower.]]
+The main risk facing those involved in left-wing politics is failing to come to terms with the fact that reality is unjust and that it is not possible to solve all the problems afflicting it within a single human lifetime. This gives rise to two tendencies: the first is to give up in the face of the world’s cruelty, and the second is to take refuge in ideological purism that allows for no compromise whatsoever. It is not necessary to lose one’s radicalism, which is, in fact, an essential element for gaining political power, as demonstrated by the crisis of European social democratic parties: [[The Perfect Electoral System|politics does not converge toward the center]][^1][^2], and is often driven by radical forces, both on the right and the left, whose role is to impose their political agenda. Compromise, when done correctly, does not mean losing one’s radicalism: [[Reform or Revolution?#A Defense of Reforms|institutional power is extremely important if it serves as a counterpower.]]
 ## The Anatomy of a Compromise
 > No man rules alone
 
@@ -36,7 +37,7 @@ Having clarified the necessity of political compromise, it is necessary to disti
 1. The subordinate compromise, or co-optation, which occurs when a political actor accepts the ideological framework of an opponent in exchange for institutional positions or inconclusive reforms. The political goal driving this is to preserve governmental stability and maximize access to office. The results of this behavior are a loss of identity, voter disillusionment, and a loss of credibility in the medium to long term.
 2. The structural compromise, which occurs when a political actor uses their institutional power to establish a minimum ideological framework that allows them to accumulate power and strengthen their identity. The goal is to shift the material balance of power in their favor, and the results are structural reforms that [[Reform or Revolution?|erode the material foundations of capitalism]].
 
-Compromise ceases to be a defeat for those with a radical agenda only when it is conceived as a temporary expression of the balance of power; otherwise, it is an essential (and even useful) process for building a more emancipated and sustainable social system.
+Compromise ceases to be a defeat for those with a radical agenda only when it is conceived as a temporary expression of the balance of power; in fact, it is an essential (and even useful) process for building a more emancipated and sustainable social system.
 
 [^1]: Stokes, D. E. (1963). Spatial models of party competition. *The American Political Science Review*, *57*(2), 368–377. https://doi.org/10.2307/1952828
 

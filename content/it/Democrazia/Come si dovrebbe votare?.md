@@ -2,7 +2,7 @@
 publish: true
 title: Come si dovrebbe votare?
 created: 2026-08-11T14:55:52.204Z
-modified: 2026-11-25T20:57:42.634Z
+modified: 2026-12-22T15:55:13.966Z
 tags:
   - democracy
   - economy
@@ -22,7 +22,7 @@ La prima parte dell'articolo si occupa del primo tipo, mentre la seconda parte s
 
 ### Il maggioritario
 
-Il sistema maggioritario è un sistema decisionale estremamente semplice, in cui si sceglie una singola preferenza in una lista di opzioni e si sceglie l’opzione che ha ottenuto il maggior numero di preferenze. 
+Il sistema maggioritario è un sistema decisionale estremamente semplice, in cui si sceglie una singola preferenza in una lista di opzioni e si sceglie l'opzione che ha ottenuto il maggior numero di preferenze. 
 
 Quando bisogna compiere una scelta tra due opzioni ci sono due caratteristiche fondamentali da tenere in considerazione:
 1. Una delle due opzioni avrà sempre una maggioranza assoluta, escludendo gli astenuti
@@ -39,7 +39,7 @@ Entrambi questi problemi si traducono in effetti reali, in particolare si verifi
 
 Per superare i problemi del maggioritario uno dei modi più comuni è quello di adottare un sistema di voto a preferenza multipla. 
 
-Il primo metodo che viene in mente è semplicemente quello di permettere all’elettore di esprimere più preferenze; si prende dunque il candidato che ha ottenuto la maggior parte dei voti. Questo sistema di voto è il migliore per prendere decisioni velocemente in situazioni informali. Esiste anche il sistema di voto opposto: si votano i candidati che si vogliono escludere. In entrambi i casi, però, c'è il forte rischio di manipolazione: basta votare (o non farlo) selettivamente per i candidati che hanno il rischio di vincere e non sono graditi. 
+Il primo metodo che viene in mente è semplicemente quello di permettere all'elettore di esprimere più preferenze; si prende dunque il candidato che ha ottenuto la maggior parte dei voti. Questo sistema di voto è il migliore per prendere decisioni velocemente in situazioni informali. Esiste anche il sistema di voto opposto: si votano i candidati che si vogliono escludere. In entrambi i casi, però, c'è il forte rischio di manipolazione: basta votare (o non farlo) selettivamente per i candidati che hanno il rischio di vincere e non sono graditi. 
 
 Un altro sistema è l'utilizzo di sistemi di voto in cui si dà un valore pesato ad ogni candidato: ad esempio assegnando ad ognuno un voto da 1 a 10. Anche in questo caso c'è un forte rischio di manipolazione, attraverso il cosiddetto "burial", ossia la strategia di dare un valore estremamente basso al candidato favorito, nel caso in cui questo non sia il proprio preferito.
 
@@ -94,10 +94,10 @@ Questo metodo funziona anche in caso di ordinamenti parziali, in quanto si assum
 
 ## Sistemi elettorali a vincitore multiplo
 
-Esistono alcuni casi, come ad esempio le elezioni dei membri dei parlamenti, in cui è possibile che più candidati vincano. La soluzione più semplice a questo problema è dividere del territorio del paese in distretti elettorali, ognuno dei quali con uguale popolazione, per poi utilizzare il sistema maggioritario per assegnare i singoli distretti. Abbiamo così ottenuto un sistema elettorale maggioritario a vincitore multiplo attraverso i cosiddetti seggi uninominali. Questa estensione del maggioritario soffre di tutti i difetti del sistema da cui deriva.
+Esistono alcuni casi, come ad esempio le elezioni dei membri dei parlamenti, in cui è possibile che più candidati vincano. La soluzione più semplice a questo problema è dividere il territorio del paese in distretti elettorali, ognuno dei quali con uguale popolazione, per poi utilizzare il sistema maggioritario per assegnare i singoli distretti. Abbiamo così ottenuto un sistema elettorale maggioritario a vincitore multiplo attraverso i cosiddetti seggi uninominali. Questa estensione del maggioritario soffre di tutti i difetti del sistema da cui deriva.
 ### Gerrymandering
 
-La divisione del territorio in circoscrizioni elettorali crea un problema: lo stesso territorio, diviso in distretti con forme diverse, può avere risultati elettorali variegati. Facciamo un esempio con una popolazione di 25 abitanti da dividere in 5 distretti. Supponiamo che il 60% degli elettori voti il partito $A$ e il 40% il partito $B$. Se li dividiamo uniformemente nei cinque distretti, otterremo tre distretti per il partito $A$ e due per il partito $B$, ma possiamo dividerli anche in altro modo: per esempio potremmo fare due distretti contenente solo elettori di $A$ e dividere in modo uniforme gli elettori rimanenti nei restanti tre distretti. In questo modo il partito $B$ otterebbe tre distretti pur essendo stato votato da una minoranza degli elettori. Nel caso di un sistema non bipartitico, come ad esempio il Regno Unito, questo fenomeno può essere ancora più accentuato: ad esempio nelle ultime elezioni il Partito Laburista ha ottenuto il 33% dei voti e il 63% dei seggi (mentre Reform UK di Nigel Farage ha ottenuto meno dell'1% dei seggi con il 14% dei voti)[^2]. In quest'ultimo caso il gerrymandering non è volontario, ma in molti altri casi lo è, come nel caso di alcuni distretti all'interno del [collegio elettorale statunitense](https://thefulcrum.us/electoral-reforms/worst-gerrymandered-districts). Ironicamente, il modo migliore per combattere il gerrymandering, senza modificare il sistema elettorale, sarebbe proprio quello di manipolare i distretti in modo da avere come risultato l'elezione dei candidati in modo proporzionale al voto.
+La divisione del territorio in circoscrizioni elettorali crea un problema: lo stesso territorio, diviso in distretti con forme diverse, può avere risultati elettorali variegati. Facciamo un esempio con una popolazione di 25 abitanti da dividere in 5 distretti. Supponiamo che il 60% degli elettori voti il partito $A$ e il 40% il partito $B$. Se li dividiamo uniformemente nei cinque distretti, otterremo tre distretti per il partito $A$ e due per il partito $B$, ma possiamo dividerli anche in altro modo: per esempio potremmo fare due distretti contenenti solo elettori di $A$ e dividere in modo uniforme gli elettori rimanenti nei restanti tre distretti. In questo modo il partito $B$ otterrebbe tre distretti pur essendo stato votato da una minoranza degli elettori. Nel caso di un sistema non bipartitico, come ad esempio il Regno Unito, questo fenomeno può essere ancora più accentuato: ad esempio nelle ultime elezioni il Partito Laburista ha ottenuto il 33% dei voti e il 63% dei seggi (mentre Reform UK di Nigel Farage ha ottenuto meno dell'1% dei seggi con il 14% dei voti)[^2]. In quest'ultimo caso il gerrymandering non è volontario, ma in molti altri casi lo è, come nel caso di alcuni distretti all'interno del [collegio elettorale statunitense](https://thefulcrum.us/electoral-reforms/worst-gerrymandered-districts). Ironicamente, il modo migliore per combattere il gerrymandering, senza modificare il sistema elettorale, sarebbe proprio quello di manipolare i distretti in modo da avere come risultato l'elezione dei candidati in modo proporzionale al voto.
 ### Il proporzionale
 
 Il modo più semplice per distribuire i seggi in funzione delle scelte degli elettori è il sistema proporzionale: ogni partito riceve un numero di seggi proporzionale al numero di voti ottenuti. 
@@ -110,10 +110,10 @@ Il primo problema è dovuto principalmente al secondo: molte persone non votano 
 
 Un modo per risolvere il problema della governabilità è quello di premiare i partiti che riescono a raggiungere la maggioranza relativa dei voti. Il suo uso è molto pericoloso, in quanto dare grandi maggioranze ai singoli partiti può portare a derive autoritarie: questo accade quando i partiti ottengono una maggioranza qualificata (solitamente i $\frac{2}{3}$ dei seggi) che permette loro di mettere mano alla Costituzione o di manipolare gli organi di controllo.
 ### L'STV e il PAV
-Non esiste un consenso accademico su quale sia il miglior sistema elettorale a vincitore multipli. Esistono fondamentalmente due soluzioni:
+Non esiste un consenso accademico su quale sia il miglior sistema elettorale a vincitori multipli. Esistono fondamentalmente due soluzioni:
 1. STV (Single Transferable Vote)
 2. PAV (Proportional Approval Voting)
-Nel primo caso l’elettore può esprimere più preferenze, ordinandole in base alla propria preferenza. Se un partito non supera la soglia necessaria a ottenere un seggio oppure ottiene più voti di quanti siano necessari a vincere il seggio, questi vengono ridistribuiti. Il funzionamento è simile all'[[#Sistemi di voto a preferenza multipla| IRV]]; esistono dei sistemi correttivi come il [CPO-STV](https://en.wikipedia.org/wiki/CPO-STV) che compara il risultato di tutte le possibili elezioni per trovare quella che più si avvicina al risultato desiderato dagli elettori. Non tutti i problemi sono risolti: ad esempio, anche il CPO-STV non possiede la proprietà di monotonicità, ma è più difficile da manipolare rispetto all'STV tradizionale. Il più grande problema è la difficoltà computazionale: trovare il risultato per un'elezione fatta con il CPO-STV senza computer è praticamente impossibile. 
+Nel primo caso l'elettore può esprimere più preferenze, ordinandole in base alla propria preferenza. Se un partito non supera la soglia necessaria a ottenere un seggio oppure ottiene più voti di quanti siano necessari a vincere il seggio, questi vengono ridistribuiti. Il funzionamento è simile all'[[#Sistemi di voto a preferenza multipla| IRV]]; esistono dei sistemi correttivi come il [CPO-STV](https://en.wikipedia.org/wiki/CPO-STV) che compara il risultato di tutte le possibili elezioni per trovare quella che più si avvicina al risultato desiderato dagli elettori. Non tutti i problemi sono risolti: ad esempio, anche il CPO-STV non possiede la proprietà di monotonicità, ma è più difficile da manipolare rispetto all'STV tradizionale. Il più grande problema è la difficoltà computazionale: trovare il risultato per un'elezione fatta con il CPO-STV senza computer è praticamente impossibile. 
 
 Il [PAV](https://en.wikipedia.org/wiki/Proportional_approval_voting) funziona in modo diverso: si scelgono tutti i candidati che si gradiscono (senza ordinarli). Dopodiché si valuta ogni possibile risultato elettorale e gli si assegna un punteggio. Il numero di voti per ogni candidato viene moltiplicato per $H(r) = 1 +\frac{1}{2}+ \dots + \frac{1}{r}$, dove $r$ è il numero di candidati eletti. Lo scenario con il maggior numero di punti vince. Facciamo un esempio con tre candidati e due eletti:
 consideriamo i tre candidati $A,B,C$ e tre gruppi di elettori:
@@ -140,4 +140,4 @@ Personalmente preferisco il CPO-STV nel caso di paesi senza una struttura federa
 
 [^1]: Schulze, M. (2023). Comment on "The best Condorcet-compatible election method: Ranked Pairs". *Constitutional Political Economy*, *35*, 439–442. https://doi.org/10.1007/s10602-023-09415-y
 
-[^2]: Wikipedia. (n.d.). *2024 United Kingdom general election*. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election
+[^2]: Wikipedia. (s.d.). *2024 United Kingdom general election*. Wikipedia, The Free Encyclopedia. https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election

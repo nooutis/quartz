@@ -2,7 +2,7 @@
 publish: true
 title: Theodicy
 created: 2026-12-09T19:05:25.061Z
-modified: 2026-12-10T14:16:31.026Z
+modified: 2026-12-22T15:55:06.849Z
 tags:
   - philosophy
   - religion
@@ -30,29 +30,29 @@ In the face of world wars, totalitarianism, and genocide, it becomes difficult t
 ## Conclusions
 The justification of God in the face of evil remains a central theme in theology and the philosophy of religion today, primarily because of the key role that suffering plays within the phenomenology of life as a whole. Many of the proposed solutions raise new theoretical difficulties: asserting, for example, that evil is necessary for a higher good or to guarantee human freedom restricts divine omnipotence and leads one to question whether God is truly free. Any attempt to reconcile the infinite concept of God with the physical reality of the world can only lead to paradoxical outcomes. Faced with this limitation of reason, all that remains is to acknowledge the impossibility of conceptually exhausting the divine mystery, shifting the answer to the realm of faith and an intimate, personal relationship with God—whether guided by religious traditions or by a rejection of them.
 
-[^1]: Seneca, L. A. (1928). *De providentia* (I.5–II.6). In *Moral Essays: Vol. 1* (J. W. Basore, trans., pp. 2–47). Harvard University Press. (Original work published ca. 63–64 CE)
+[^1]: Seneca, L. A. (1928). *De providentia* (I.5–II.6). In *Moral Essays: Vol. 1* (J. W. Basore, Trans., pp. 2–47). Harvard University Press. (Original work published ca. 63–64 CE)
 
-[^2]: Plotinus. (1966). *Enneads I* (Treatise I.8, “On the Origin of Evils,” §§ 3–4, 10; A. H. Armstrong, trans.). Harvard University Press. (Original work published ca. 268–270 CE)
+[^2]: Plotinus. (1966). *Enneads I* (Treatise I.8, “On the Origin of Evils,” §§ 3–4, 10; A. H. Armstrong, Trans.). Harvard University Press. (Original work published ca. 268–270 CE)
 
-[^3]: Augustine. (2010). *On Free Will* (R. J. Teske, trans.). In B. Ramsey (ed.), *On the Free Choice of the Will, on Grace and Free Choice, and Other Writings* (pp. 3–126). New City Press. (Original work published ca. 388–395 CE) — Passage: 2.19.53.
+[^3]: Augustine. (2010). *On Free Will* (R. J. Teske, Trans.). In B. Ramsey (Ed.), *On the Free Choice of the Will, on Grace and Free Choice, and Other Writings* (pp. 3–126). New City Press. (Original work published ca. 388–395 CE) — Passage: 2.19.53.
 
-[^4]: Augustine. (1999). *On Rebuke and Grace* (R. J. Teske, trans.). In R. J. Teske (ed.), *Answer to the Pelagians, IV: To the Monks of Hadrumetum and Provence* (pp. 109–145). New City Press. (Original work published ca. 426–427 CE) — Passage: 2.3–4.
+[^4]: Augustine. (1999). *On Rebuke and Grace* (R. J. Teske, Trans.). In R. J. Teske (Ed.), *Answer to the Pelagians, IV: To the Monks of Hadrumetum and Provence* (pp. 109–145). New City Press. (Original work published ca. 426–427 CE) — Passage: 2.3–4.
 
-[^5]: Thomas Aquinas. (1947). *Summa Theologiae* (Fathers of the English Dominican Province, trans.). Benziger Brothers. (Original work published ca. 1266–1273) — Passage: I, q. 2, a. 3, ad 1; I, q. 19, a. 9; I, q. 48, a. 3.
+[^5]: Thomas Aquinas. (1947). *Summa Theologiae* (Fathers of the English Dominican Province, Trans.). Benziger Brothers. (Original work published ca. 1266–1273) — Passage: I, q. 2, a. 3, ad 1; I, q. 19, a. 9; I, q. 48, a. 3.
 
 [^6]: Vasalou, S. (2008). *Moral Agents and Their Deserts: The Character of Muʿtazilite Ethics* (chapters 2–3). Princeton University Press.
 
-[^7]: Ibn Sīnā (Avicenna). (2005). *The Metaphysics of Healing* (*Kitāb al-Shifāʾ*, *Al-Ilāhiyyāt*, Book IX, chap. 6; M. E. Marmura, trans.). Brigham Young University Press. (Original work published ca. 1020–1027)
+[^7]: Ibn Sīnā (Avicenna). (2005). *The Metaphysics of Healing* (*Kitāb al-Shifāʾ*, *Al-Ilāhiyyāt*, Book IX, chap. 6; M. E. Marmura, Trans.). Brigham Young University Press. (Original work published ca. 1020–1027)
 
-[^8]: Śaṅkara. (1962). *Brahma-Sūtra-Bhāṣya* (II.1.34–36; Swami Gambhirananda, trans.). Advaita Ashrama. (Original work ca. 8th century)
+[^8]: Śaṅkara. (1962). *Brahma-Sūtra-Bhāṣya* (II.1.34–36; Swami Gambhirananda, Trans.). Advaita Ashrama. (Original work ca. 8th century)
 
 [^9]: Leibniz, G. W. (1985). *Theodicy: Essays on the Goodness of God, the Freedom of Man, and the Origin of Evil* (Part I, §§ 7–10, 20–26; E. M. Huggard, Trans.). Open Court. (Original work published in 1710)
 
 
-[^10]: Hume, D. (2007). *Dialogues concerning natural religion* (Parts X–XI; D. Coleman, ed.). Cambridge University Press. (Original work published in 1779)
+[^10]: Hume, D. (2007). *Dialogues concerning natural religion* (Parts X–XI; D. Coleman, Ed.). Cambridge University Press. (Original work published in 1779)
 
 
-[^11]: Kant, I. (1996). On the failure of all philosophical attempts at theodicy. In *Religion and Rational Theology* (A. W. Wood & G. Di Giovanni, Trans., pp. 19–37). Cambridge University Press. (Original work published in 1791)
+[^11]: Kant, I. (1996). On the miscarriage of all philosophical trials in theodicy. In *Religion and Rational Theology* (A. W. Wood & G. Di Giovanni, Trans., pp. 19–37). Cambridge University Press. (Original work published in 1791)
 
 
-[^12]: Jonas, H. (1987). *The Concept of God after Auschwitz: A Jewish Voice*. Suhrkamp Verlag. (Original lecture delivered in 1984)
+[^12]: Jonas, H. (1987). *Der Gottesbegriff nach Auschwitz: Eine jüdische Stimme*. Suhrkamp Verlag. (Original lecture delivered in 1984)

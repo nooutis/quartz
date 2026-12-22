@@ -2,7 +2,7 @@
 publish: true
 title: The Perfect Electoral System
 created: 2026-10-07T19:12:26.186Z
-modified: 2026-11-25T21:06:53.802Z
+modified: 2026-12-22T15:54:56.958Z
 tags:
   - democracy
   - economy
@@ -18,7 +18,7 @@ One assumption we can make when discussing preferences along a spectrum—such a
 
 Mathematically, assuming we have a totally ordered set of alternatives $X$ and a preference function $u$, we can define a unimodal preference function if there exists a point $x^*$ that satisfies these two conditions:
 1. Given $x, y$ belonging to $X$, with $x < y \leq x^*$, it holds that $u(x) < u(y)$
-2. If, on the other hand, $x^* \leq x \leq y$, then it holds that: $u(y) < u(x)$
+2. If, on the other hand, $x^* \leq x < y$, then it holds that: $u(y) < u(x)$
 
 ## Median Voter Theorem
 Assuming, therefore, that we have unimodal preferences and rational voters—that is, voters who always vote for the option that guarantees the most desired outcome—it can be shown that a function that returns the vote of the median voter—that is, by ranking the voters in order of their preferences, the vote in the middle of this sequence (at position $\frac{n+1}{2}$) is chosen as the result, yields a Condorcet winner.

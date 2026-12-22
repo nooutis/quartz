@@ -2,7 +2,7 @@
 publish: true
 title: How should we vote?
 created: 2026-08-17T15:01:01.808Z
-modified: 2026-11-25T20:58:03.340Z
+modified: 2026-12-22T15:54:56.947Z
 tags:
   - democracy
   - economy
@@ -29,7 +29,7 @@ The plurality system is an extremely simple decision-making system in which vote
 When faced with a choice between two options, there are two fundamental characteristics to consider:  
   
 1. One of the two options will always have an absolute majority, excluding abstentions.  
-2. A single preference is required, which, in this case, means giving a precise to all possible options.
+2. A single preference is required, which, in this case, means giving a precise ranking of both options.
   
 ### Problems with the Plurality System  
   
@@ -77,9 +77,9 @@ This time, A is eliminated, having 26 votes. A's votes are redistributed to B, w
 A better system in this case is [Ranked pairs](https://en.wikipedia.org/wiki/Ranked_pairs)[^1]. The method involves evaluating the preference between all possible pairs of candidates, then using these comparisons to determine a winner, starting with the pairs with the largest difference in preference. Consider the previous scenario:  
   
 * A vs. B:  
-	* Prefer A: 28 + 55 = 83  
+	* Prefer A: 28 + 45 = 73  
 	* Prefer B: 27  
-	* A wins against B by a margin of 56 votes.  
+	* A wins against B by a margin of 46 votes.  
 * C vs. A:  
 	* Prefer C: 27 + 45 = 72  
 	* Prefer A: 28  
@@ -91,7 +91,7 @@ A better system in this case is [Ranked pairs](https://en.wikipedia.org/wiki/Ran
   
 Now, order these pairs in descending order:  
   
-1. A > B (56)  
+1. A > B (46)  
 2. C > A (44)  
 3. B > C (10)  
   
@@ -105,7 +105,7 @@ In some cases, such as elections for parliamentary members, it may be possible f
   
 ### Gerrymandering  
   
-Dividing a territory into electoral districts creates a problem: the same territory, divided into districts with different shapes, can produce varied electoral results. Consider an example with a population of 25 people to be divided into 5 districts. Suppose that 60% of voters support party A and 40% support party B. If divided uniformly into five districts, we would obtain three districts for party A and two for party B. However, we could also divide them in another way: we could create one district containing only voters for party A and divide the remaining voters uniformly among the remaining four districts. In this way, party B would receive three districts, despite receiving less than half of the votes. In a non-two-party system, such as the United Kingdom, this phenomenon can be even more pronounced: in the most recent election, the Labour Party received 33% of the votes and 63% of the seats (while Reform UK, led by Nigel Farage, received less than 1% of the seats with 14% of the vote)[^2]. In the latter case, gerrymandering is not intentional, but it often is, as seen in some districts within the [United States Electoral College](https://thefulcrum.us/electoral-reforms/worst-gerrymandered-districts). Ironically, the best way to fight gerrymandering, without changing the electoral system, would be to manipulate the districts in such a way as to achieve a result that is proportional to the vote.  
+Dividing a territory into electoral districts creates a problem: the same territory, divided into districts with different shapes, can produce varied electoral results. Consider an example with a population of 25 people to be divided into 5 districts. Suppose that 60% of voters support party A and 40% support party B. If divided uniformly into five districts, we would obtain three districts for party A and two for party B. However, we could also divide them in another way: we could create two districts containing only voters for party A and divide the remaining voters uniformly among the remaining three districts. In this way, party B would receive three districts, despite receiving less than half of the votes. In a non-two-party system, such as the United Kingdom, this phenomenon can be even more pronounced: in the most recent election, the Labour Party received 33% of the votes and 63% of the seats (while Reform UK, led by Nigel Farage, received less than 1% of the seats with 14% of the vote)[^2]. In the latter case, gerrymandering is not intentional, but it often is, as seen in some districts within the [United States Electoral College](https://thefulcrum.us/electoral-reforms/worst-gerrymandered-districts). Ironically, the best way to fight gerrymandering, without changing the electoral system, would be to manipulate the districts in such a way as to achieve a result that is proportional to the vote.  
   
 ### Proportional Representation  
   

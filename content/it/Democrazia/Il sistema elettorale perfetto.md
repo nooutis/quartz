@@ -2,7 +2,7 @@
 publish: true
 title: Il sistema elettorale perfetto
 created: 2026-08-12T12:50:58.852Z
-modified: 2026-11-25T21:06:53.804Z
+modified: 2026-12-22T15:54:31.578Z
 tags:
   - democracy
   - economy
@@ -18,10 +18,10 @@ Un'assunzione che possiamo fare quando parliamo di preferenze all'interno di uno
 
 Matematicamente, assumendo di avere un insieme di alternative $X$, totalmente ordinato e una funzione di preferenza $u$, possiamo definire una funzione di preferenza unimodale se esiste un punto $x^*$ che soddisfa queste due condizioni:
 1. Dati $x,y$ appartenenti a $X$, con $x < y \leq x^*$, vale che $u(x) < u(y)$.
-2. Se invece vale $x^* \leq x \leq y$, allora vale che: $u(y) < u(x)$l
+2. Se invece vale $x^* \leq x < y$, allora vale che: $u(y) < u(x)$
 
 ## Teorema dell'elettore mediano
-Assumendo quindi di avere preferenze unimodali ed elettori razionali, cioè elettori che votano sempre l'opzione che garantisce il risultato più desiderato, si dimostra che una funzione che restituisce il voto dell'elettore mediano, ossia, disponendo in ordine gli elettore in base alla loro preferenza, si sceglie come risultato il voto che si trova nel mezzo di questa fila (nella posizione  $\frac{n+1}{2}$), dà come risultato un vincitore di Condorcet.
+Assumendo quindi di avere preferenze unimodali ed elettori razionali, cioè elettori che votano sempre l'opzione che garantisce il risultato più desiderato, si dimostra che una funzione che restituisce il voto dell'elettore mediano, ossia, disponendo in ordine gli elettori in base alla loro preferenza, si sceglie come risultato il voto che si trova nel mezzo di questa fila (nella posizione  $\frac{n+1}{2}$), dà come risultato un vincitore di Condorcet.
 
 #### Dimostrazione
 Vogliamo dimostrare che, se si vota tra il punto $y$ e il punto mediano, il vincitore sarà il punto mediano.
@@ -48,5 +48,5 @@ L'illusione di una scelta razionale e delle preferenze unimodali, che renderebbe
 
 [^1]: Egan, P. J. (2014). "Do something" politics and double-peaked policy preferences. *The Journal of Politics*, *76*(2), 333–349. https://www.researchgate.net/publication/271817998_Do_Something_Politics_and_Double-Peaked_Policy_Preferences
 
-[^2]: Abou-Chadi, T., Häusermann, S., Mitteregger, R., Mosimann, N., & Wagner, M. (2024). Losing the middle ground. In S. Häusermann & H. Kitschelt (Eds.), *Beyond social democracy: The transformation of the left in emerging knowledge societies*. Cambridge University Press. https://www.cambridge.org/core/books/beyond-social-democracy/losing-the-middle-ground/5BC955192A4328004AE46990F5B54826
+[^2]: Abou-Chadi, T., Häusermann, S., Mitteregger, R., Mosimann, N., & Wagner, M. (2024). Losing the middle ground. In S. Häusermann & H. Kitschelt (A cura di), *Beyond social democracy: The transformation of the left in emerging knowledge societies*. Cambridge University Press. https://www.cambridge.org/core/books/beyond-social-democracy/losing-the-middle-ground/5BC955192A4328004AE46990F5B54826
 	

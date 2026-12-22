@@ -2,7 +2,7 @@
 publish: true
 title: Naturalization
 created: 2026-11-25T21:11:52.059Z
-modified: 2026-12-08T19:04:57.358Z
+modified: 2026-12-22T15:55:06.818Z
 tags:
   - philosophy
   - politics
@@ -21,7 +21,7 @@ The process of naturalization is a complex phenomenon through which, by drawing 
 With modernity, this process shifted from the political to the economic sphere.
 ## The Illusion of the Market as Natural
 ### From the Natural State to Contractualism
-The illusion of the state as natural is shattered by the contractualist tradition, according to which it is the result of a social contract among individuals. This shift was fundamental to the fall of feudalism and the rise of the capitalist economic system. In particular, it is important to analyze Locke’s liberalism, according to which private property is a natural right: this notion of naturalness replaces that of the state, but does not change the logic of the mechanism—namely, the use of the concept of nature to justify a material phenomenon. The state thus arises from a social contract with the aim of protecting individuals’ private property: the state becomes negotiable, the natural economy[^2].
+The illusion of the state as natural is shattered by the contractualist tradition, according to which it is the result of a social contract among individuals. This shift was fundamental to the fall of feudalism and the rise of the capitalist economic system. In particular, it is important to analyze Locke’s liberalism, according to which private property is a natural right: this notion of naturalness replaces that of the state, but does not change the logic of the mechanism—namely, the use of the concept of nature to justify a material phenomenon. The state thus arises from a social contract with the aim of protecting individuals’ private property: the state becomes negotiable, the economy becomes natural[^2].
 ### Homo economicus
 The contemporary pinnacle of naturalization concerns the capitalist economy and, in particular, the market: neoclassical economics has long treated the market, private ownership of the means of production, the maximization of individual benefit, and competition as universal expressions of human nature. The individual is conceptualized through *homo economicus*, upon whom an economic model is built that claims to describe the world in the same way that physics does[^3]. The assumptions of *homo economicus* have profound political and social implications:
 - They ignore power asymmetries, erasing in particular the differences between those who own the means of production and those who do not.

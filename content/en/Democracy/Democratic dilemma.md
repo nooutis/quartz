@@ -2,7 +2,7 @@
 publish: true
 title: Democratic dilemma
 created: 2026-08-11T15:58:12.280Z
-modified: 2026-12-08T19:04:57.451Z
+modified: 2026-12-22T15:54:56.940Z
 tags:
   - democracy
   - economy
@@ -14,13 +14,13 @@ tags:
 [[Il dilemma democratico|Italiano]]
 # On Necessity and Impossibility  
 
-> [In this world of sin and woe. No one pretends that democracy is perfect or all-wise. Indeed, it has been said that democracy is the worst form of Government except all those other forms that have been tried from time to time](https://api.parliament.uk/historic-hansard/commons/1947/nov/11/parliament-bill)  
+> [Many forms of Government have been tried, and will be tried in this world of sin and woe. No one pretends that democracy is perfect or all-wise. Indeed, it has been said that democracy is the worst form of Government except all those other forms that have been tried from time to time](https://api.parliament.uk/historic-hansard/commons/1947/nov/11/parliament-bill)  
  > 
 > Winston Churchill, House of Commons, November 11, 1947, 207  
   
 ## What is Democracy?  
   
-It is necessary, as a first step, to clarify what democracy is: generally, it is an umbrella term that identifies various political and social systems, characterized by the participation of all members of a community in the management of power, whether it be political, economic, familial, or otherwise. The term originated in a purely political context, but has subsequently expanded to encompass any social context.[^2][^3] We speak of economic democracy, democracy in the workplace, and democratic pedagogy.[^4][^5]. Before examining the limitations of democratic decision-making processes, it is important to explain why they are necessary and preferable: fundamentally, democracy has two advantages over other forms of government: it tends to be more just and function better. Drawing on John Rawls’ perspective, it is possible to consider democracy as intrinsically just because it embodies formal and political equality among citizens, allowing them to participate in the creation of the rules to which they are subject. Assuming that human beings are equal in rights, and that a society is just when individuals reach an agreement, abstracting from any particular, individual, or private interest, we arrive at the conclusion that justice can only be achieved through collective participation. As for functionality, the presence of strong democratic institutions is correlated with lower rates of corruption, greater economic prosperity, and a higher quality of life.[^6][^7]. There is also a question of stability: well-established democracies tend to be more stable than other forms of government. The reference is not so much to the longevity of governments or their ideological homogeneity, but rather to the fact that democracies, when well-established, tend to maintain their structural characteristics even during periods of crisis. Specifically, a similar relationship exists to that of a horseshoe: the most ruthless autocracies, often economically linked to the production of raw materials, tend to be stable alongside well-established democracies, while intermediate regimes tend to be more unstable and experience more frequent structural changes.[^8]  
+It is necessary, as a first step, to clarify what democracy is: generally, it is an umbrella term that identifies various political and social systems, characterized by the participation of all members of a community in the management of power, whether it be political, economic, familial, or otherwise. The term originated in a purely political context, but has subsequently expanded to encompass any social context.[^1][^2] We speak of economic democracy, democracy in the workplace, and democratic pedagogy.[^3][^4]. Before examining the limitations of democratic decision-making processes, it is important to explain why they are necessary and preferable: fundamentally, democracy has two advantages over other forms of government: it tends to be more just and function better. Drawing on John Rawls’ perspective, it is possible to consider democracy as intrinsically just because it embodies formal and political equality among citizens, allowing them to participate in the creation of the rules to which they are subject. Assuming that human beings are equal in rights, and that a society is just when individuals reach an agreement, abstracting from any particular, individual, or private interest, we arrive at the conclusion that justice can only be achieved through collective participation. As for functionality, the presence of strong democratic institutions is correlated with lower rates of corruption, greater economic prosperity, and a higher quality of life.[^5][^6]. There is also a question of stability: well-established democracies tend to be more stable than other forms of government. The reference is not so much to the longevity of governments or their ideological homogeneity, but rather to the fact that democracies, when well-established, tend to maintain their structural characteristics even during periods of crisis. Specifically, a similar relationship exists to that of a horseshoe: the most ruthless autocracies, often economically linked to the production of raw materials, tend to be stable alongside well-established democracies, while intermediate regimes tend to be more unstable and experience more frequent structural changes.[^7]  
   
 Within the framework of political organization, there are primarily two forms in which democratic decision-making can be implemented:  
   
@@ -64,7 +64,7 @@ Even more surprising is Arrow’s Impossibility Theorem: by imposing four criter
 Let us consider a situation with:  
   
 * a set of voters N = {1, 2, …, n} with n ≥ 2;  
-* a set of candidates X containing at least 4 elements.  
+* a set of candidates X containing at least 3 elements.  
   
 Consider a candidate, b ∈ X, and assume that every voter has placed b at the bottom of their preference list. We deduce that b must be at the bottom of the preference list (2). Now, assume that b moves from the bottom to the top of the preference list for each voter, one at a time, until, for voter n, the property (2) dictates that b is the candidate preferred by the system.  
   
@@ -113,16 +113,16 @@ Gibbard’s theorem gives us an important limitation on what an electoral system
   
 In any case, we must consider that even if mathematical perfection does not exist, electoral systems can and must be improved. Electoral systems such as the United States’ Electoral College, built to favor Republicans; the complex electoral system in France, built to favor the center-right liberal establishment; and the single-member constituencies in the United Kingdom, are only a few examples of the poor electoral systems that still exist today and that have been built to favor the interests of powerful groups, rather than to guarantee citizen representation. One could argue that these systems are built to create a compromise between stability and representation, but this does not justify the fact that a candidate can theoretically win elections with only a quarter of the votes [(United States)](https://www.npr.org/2016/11/02/500112248/how-to-win-the-presidency-with-27-percent-of-the-popular-vote), or that the party that received the most votes may not be the party with the most representatives in parliament [(France, 2024)](https://fr.wikipedia.org/wiki/Élections_législatives_françaises_de_2024), or that electoral results can be completely different from the votes cast by citizens [(United Kingdom, 2015)](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election#Results).  
   
-[^2]: Encyclopaedia Britannica. (n.d.). *Democracy*. Britannica. https://www.britannica.com/topic/democracy  
+[^1]: Encyclopaedia Britannica. (n.d.). *Democracy*. Britannica. https://www.britannica.com/topic/democracy  
   
-[^3]: Dimova, G. (2020). *Democracy beyond elections: Government accountability in the media age*. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-25294-6  
+[^2]: Dimova, G. (2020). *Democracy beyond elections: Government accountability in the media age*. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-25294-6  
   
-[^4]: Dewey, J. (2004). *Democrazia e educazione* (chap. 7; E. Agnoletti & P. Paduano, Trans.). Edizioni Anicia. (Original work published 1916). https://www.edizionianicia.it/prodotto/democrazia-e-educazione/  
+[^3]: Dewey, J. (2004). *Democrazia e educazione* (chap. 7; E. Agnoletti & P. Paduano, Trans.). Edizioni Anicia. (Original work published 1916). https://www.edizionianicia.it/prodotto/democrazia-e-educazione/  
   
-[^5]: Pateman, C. (1970). *Participation and democratic theory* (chaps. 1–3). Cambridge University Press. https://www.cambridge.org/core/books/participation-and-democratic-theory/75E1EDCA6842303901349FB5D3B0F261  
+[^4]: Pateman, C. (1970). *Participation and democratic theory* (chaps. 1–3). Cambridge University Press. https://www.cambridge.org/core/books/participation-and-democratic-theory/75E1EDCA6842303901349FB5D3B0F261  
   
-[^6]: Our World in Data. (n.d.). *Democracies tend to have lower levels of corruption*. https://ourworldindata.org/data-insights/democracies-tend-to-have-lower-levels-of-corruption  
+[^5]: Our World in Data. (n.d.). *Democracies tend to have lower levels of corruption*. https://ourworldindata.org/data-insights/democracies-tend-to-have-lower-levels-of-corruption  
   
-[^7]: Center for American Progress. (n.d.). *Democracies deliver better economic opportunities, rights, and health for their people*. https://www.americanprogress.org/article/democracies-deliver-better-economic-opportunities-rights-and-health-for-their-people/  
+[^6]: Center for American Progress. (n.d.). *Democracies deliver better economic opportunities, rights, and health for their people*. https://www.americanprogress.org/article/democracies-deliver-better-economic-opportunities-rights-and-health-for-their-people/  
   
-[^8]: Slinko, E., Bilyuga, S., Zinkina, J., & Korotayev, A. (2017). Regime type and political destabilization in cross-national perspective. *Cross-Cultural Research*, *51*(1), 26–50. https://doi.org/10.1177/1069397116676485
+[^7]: Slinko, E., Bilyuga, S., Zinkina, J., & Korotayev, A. (2017). Regime type and political destabilization in cross-national perspective. *Cross-Cultural Research*, *51*(1), 26–50. https://doi.org/10.1177/1069397116676485

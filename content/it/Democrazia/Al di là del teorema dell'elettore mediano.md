@@ -2,8 +2,9 @@
 publish: true
 title: Al di là del teorema dell'elettore mediano
 created: 2026-10-23T06:18:32.659Z
-modified: 2026-11-25T21:06:53.803Z
+modified: 2026-12-22T15:55:13.966Z
 tags:
+  - democracy
   - philosophy
   - politics
   - economy
@@ -11,7 +12,7 @@ tags:
 
 [[Beyond the Median Voter Theorem|English]]
 ## Premessa
-Il teorema dell’elettore mediano, essendo un teorema, è un risultato matematico che non può essere messo in discussione. Si possono invece mettere in discussione le premesse e le definizioni del teorema. L'enunciato del teorema è il seguente:
+Il teorema dell'elettore mediano, essendo un teorema, è un risultato matematico che non può essere messo in discussione. Si possono invece mettere in discussione le premesse e le definizioni del teorema. L'enunciato del teorema è il seguente:
 
 > Sotto le ipotesi di uno spazio unidimensionale, numero dispari di elettori e preferenze unimodali, il punto ideale dell'elettore mediano, $x^*_m$ è un vincitore di Condorcet: esso sconfigge o pareggia qualsiasi alternativa $y \in X \setminus \{x_m^*\}$ in una votazione a coppie.
 
@@ -32,7 +33,7 @@ Il rischio principale che si presenta per chi si occupa di politica a sinistra �
 
 Il compromesso è un processo fondamentale all'interno dell'azione politica: nella quasi totalità dei casi, infatti, non esiste una sola forza in grado di ottenere e mantenere il potere senza la collaborazione con altri attori. Questo è valido sia nel caso delle democrazie partitiche, in cui le forze sono rappresentate da partiti in lotta per la maggioranza nel parlamento, sia nelle dittature, in cui le forze in gioco sono rappresentate da gruppi di potere che operano spesso in modo esterno alla legge. Quindi, anche a patto di prendere il potere con la forza, è necessario riuscire a trovare una linea politica condivisa da un numero sufficiente di partecipanti in modo da riuscire a mantenerlo nel tempo. 
 ### Che compromessi accettare?
-Dopo aver chiarito la necessità del compromesso politico, è necessario chiarire quali siano i compromessi accettabili, che mantengono l’integrità del progetto politico, e quali invece siano delle cooptazioni che portano alla perdita della propria radicalità. Esistono fondamentalmente due tipi di compromesso:
+Dopo aver chiarito la necessità del compromesso politico, è necessario chiarire quali siano i compromessi accettabili, che mantengono l'integrità del progetto politico, e quali invece siano delle cooptazioni che portano alla perdita della propria radicalità. Esistono fondamentalmente due tipi di compromesso:
 1. Il compromesso subordinato, o cooptazione, che avviene quando un attore politico accetta il perimetro ideologico dell'avversario in cambio di cariche istituzionali o di riforme inconcludenti. L'obiettivo politico che lo motiva è quello di preservare la stabilità di governo e di massimizzare l'accesso alle cariche. I risultati di questo comportamento sono la perdita di identità, la delusione dell'elettorato e la perdita di credibilità a medio-lungo termine.
 2. Il compromesso strutturale, che avviene quando un attore politico utilizza il proprio potere istituzionale per fissare un perimetro ideologico minimo che permette di accumulare potere e rafforzare la propria identità. L'obiettivo è quello di spostare a proprio favore i rapporti di forza materiali e i risultati sono riforme strutturali che [[Riforma o rivoluzione?|erodono le basi materiali del capitalismo]].
 

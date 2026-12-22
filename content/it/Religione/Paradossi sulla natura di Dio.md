@@ -2,7 +2,7 @@
 publish: true
 title: Paradossi sulla natura di Dio
 created: 2026-12-10T11:37:21.280Z
-modified: 2026-12-17T15:05:56.589Z
+modified: 2026-12-22T15:55:13.969Z
 tags:
   - philosophy
   - religion
@@ -11,13 +11,13 @@ tags:
 [[Paradoxes on the Nature of God|English]]
 
 ## Onnipotenza  
-Tra tutti gli attributi di Dio, il più pericoloso da un punto di vista logico e filosofico è quello dell’onnipotenza. Se con il concetto di onnipotenza si intende la capacità di compiere qualsiasi cosa, allora è sufficiente chiedersi se Dio possa rompere le leggi della logica direttamente, per esempio creando un cerchio quadrato; tuttavia questa è una contraddizione banale e, anche se viene da chiedersi come sia possibile che Dio sia limitato dalle regole della logica, basta imporre il vincolo che Dio non possa romperle direttamente. Anche questo accorgimento però non è sufficiente a risolvere il problema, che si ripresenta in una forma più sofisticata:
+Tra tutti gli attributi di Dio, il più pericoloso da un punto di vista logico e filosofico è quello dell'onnipotenza. Se con il concetto di onnipotenza si intende la capacità di compiere qualsiasi cosa, allora è sufficiente chiedersi se Dio possa rompere le leggi della logica direttamente, per esempio creando un cerchio quadrato; tuttavia questa è una contraddizione banale e, anche se viene da chiedersi come sia possibile che Dio sia limitato dalle regole della logica, basta imporre il vincolo che Dio non possa romperle direttamente. Anche questo accorgimento però non è sufficiente a risolvere il problema, che si ripresenta in una forma più sofisticata:
 > Dio può creare un masso che Egli stesso non possa sollevare? Se può crearlo, può sollevarlo?
 
 Se può creare tale masso e sollevarlo, allora non è onnipotente, perché non è in grado di creare un masso che non possa essere sollevato. Se invece non può creare un masso del genere, allora non è onnipotente. La domanda filosofica sottostante è:
 >Può Dio rendersi inabile a fare qualcosa?
 
- La risposta è nuovamente restringere il campo di azione dell’onnipotenza, che diventa la possibilità di compiere qualsiasi azione che sia coerente con la natura e la volontà della divinità: in questo modo Dio agirà in modo coerente con la sua onnipotenza, non rinunciandovi. Esiste anche un approccio opposto, secondo cui Dio è in grado di autolimitarsi, rinunciando alla propria onnipotenza.
+ La risposta è nuovamente restringere il campo di azione dell'onnipotenza, che diventa la possibilità di compiere qualsiasi azione che sia coerente con la natura e la volontà della divinità: in questo modo Dio agirà in modo coerente con la sua onnipotenza, non rinunciandovi. Esiste anche un approccio opposto, secondo cui Dio è in grado di autolimitarsi, rinunciando alla propria onnipotenza.
  Questo paradosso crea però altre questioni sulla natura di Dio e, in particolare, la relazione tra la sua onnipotenza, la sua onniscienza e la temporalità.
 ## Onnipotenza senza prescienza
 Per risolvere il problema della [[La teodicea|Teodicea]], ossia giustificare la compatibilità tra onniscienza, onnipotenza, benevolenza ed esistenza del male, una delle proposte è quella di considerare l'onnipotenza e l'onniscienza di Dio in modo più limitato, assumendo che la conoscenza divina coinvolga solo il passato e presente. Inoltre questa visione implica la temporalità di Dio, legandolo all'esperienza temporale umana. L'onnipotenza, come considerata finora, implica l'onniscienza: se Dio può compiere qualsiasi azione coerente con la sua natura e volontà, allora egli deve conoscere tutto ciò che esiste, altrimenti non sarebbe in grado di agirvi, tuttavia esistono anche altre forme di onnipotenza, che non la comprendono. 
@@ -30,7 +30,7 @@ Il primo paradosso da considerare parte dall'idea del paradosso del mentitore: p
 Inoltre, se Dio è onnisciente, Egli non può conoscere cosa voglia dire non conoscere qualcosa, in quanto la sua conoscenza esclude per definizione lo stato di ignoranza. 
 > Può Dio esperire l'ignoranza?
 
-La questione si può risolvere restringendo il campo di azione dell’onniscienza alla conoscenza di tutte e sole le proposizioni non autoreferenziali. L'inesistenza di un insieme di tutti gli insiemi rende difficile la formalizzazione: prendendo l'insieme di tutte le verità, si nota che ogni suo sottoinsieme corrisponde a una verità distinta, violando il teorema di Cantor, per cui $|\mathcal{P}(X)| > |X|$[^2]. Non è quindi possibile formalizzare l'insieme di tutte le verità, ma bisogna ricorrere ad altre strade.
+La questione si può risolvere restringendo il campo di azione dell'onniscienza alla conoscenza di tutte e sole le proposizioni non autoreferenziali. L'inesistenza di un insieme di tutti gli insiemi rende difficile la formalizzazione: prendendo l'insieme di tutte le verità, si nota che ogni suo sottoinsieme corrisponde a una verità distinta, violando il teorema di Cantor, per cui $|\mathcal{P}(X)| > |X|$[^2]. Non è quindi possibile formalizzare l'insieme di tutte le verità, ma bisogna ricorrere ad altre strade.
 Altre soluzioni sono l'onniscienza non insiemistica e l'uso della gerarchia dei linguaggi: Dio conosce ogni verità di livello $n$ dal metalinguaggio di livello $n+1$ senza comprendere proposizioni che parlino della totalità della sua stessa conoscenza.
 
 ## Cartesio e l'onnipotenza assoluta di Dio
